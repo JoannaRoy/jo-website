@@ -1,6 +1,7 @@
 import type React from "react";
 import { useState } from "react";
 import { PageGrid } from "@/components/item-grids.tsx";
+import { SparkleText } from "@/components/sparkle-text.tsx";
 import {
   type Note,
   NumberedNote,
@@ -152,7 +153,7 @@ const Home: React.FC = () => {
             </div>
             <div className="flex flex-col gap-1 min-w-0 flex-1">
               <h2 className="text-lg md:text-2xl font-semibold text-gray-900">
-                Hello! My name is Joanna.
+                <SparkleText>Hello! My name is Joanna.</SparkleText>
               </h2>
               <p
                 className="mt-2 text-sm md:text-base text-gray-500"

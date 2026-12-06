@@ -62,3 +62,22 @@
     animation: none;
   }
 }
+
+/* Easter egg: sparkle trail that follows the mouse over the name on the home page */
+.sparkle-text {
+  position: relative;
+  display: inline-block;
+  cursor: default;
+}
+
+.sparkle {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+  animation: sparkle-fall 700ms ease-out forwards;
+}
+
+@keyframes sparkle-fall {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 0.9; }
+  100% { transform: translate(calc(-50% + var(--sparkle-drift, 0px)), calc(-50% + 14px)) scale(0.3) rotate(45deg); opacity: 0; }
+}
