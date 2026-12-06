@@ -1,6 +1,11 @@
 import type React from "react";
 import { useState } from "react";
 import { PageGrid } from "@/components/item-grids.tsx";
+import {
+  type Note,
+  NumberedNote,
+  NumberedNotes,
+} from "@/components/numbered-notes.tsx";
 import "@/styling/Animations.css";
 import { Link } from "react-router-dom";
 
@@ -25,28 +30,76 @@ const exploreLinks = [
   },
 ];
 
+const linkClass = "underline hover:text-gray-900";
+const listClass = "list-disc pl-4 space-y-1";
+
+const proNotes: Note[] = [
+  {
+    label: "Organizations",
+    content: (
+      <ul className={listClass}>
+        <li><a href="https://www.demnext.org/" className={linkClass}>DemocracyNext</a> (work on facilitating and making resources for facilitating citizens assemblies)</li>
+        <li><a href="https://metagov.org/" className={linkClass}>Metagov</a> (work on tools to enable online communities to govern themselves)</li>
+        <li><a href="https://www.cip.org/" className={linkClass}>The Collective Intelligence Project</a> (work on ways for communities and the wider public to shape how AI is built, evaluated, and governed)</li>
+      </ul>
+    ),
+  },
+  {
+    label: "Platforms",
+    content: (
+      <ul className={listClass}>
+        <li><a href="https://pol.is/home2" className={linkClass}>Pol.is</a> (open-source, has been <a href="https://compdemocracy.org/Case-studies/" className={linkClass}>widely used in deliberations</a>)</li>
+        <li><a href="https://www.civicdialogues.org/" className={linkClass}>Civic Dialogues</a> (smaller-scale, live deliberations)</li>
+        <li><a href="https://deliberation.stanford.edu/tools-resources/online-deliberation-platform" className={linkClass}>Stanford’s Online Deliberation Platform</a> (also open-source, AI-assisted deliberation platform)</li>
+        <li><a href="https://www.remesh.ai/approach/collective-dialogue" className={linkClass}>Remesh Collective Dialogue System</a> (commercial, AI-assisted group consultations)</li>
+      </ul>
+    ),
+  },
+  {
+    label: "Citizens Assemblies",
+    content: <><a href="https://assemblyguide.demnext.org/" className={linkClass}>This guide from DemNext</a> has a pretty good overview on how they work and where they can be useful.<br /><br /> These types of assemblies have been adopted on national (e.g. <a href="https://www.conventioncitoyennepourleclimat.fr/en/" className={linkClass}>France</a> and <a href="https://citizensassembly.ie/" className={linkClass}>Ireland</a>), and local levels (eg. <a href="https://www.victoriasaanich.ca/" className={linkClass}>Victoria and Saanich</a> - Canada, <a href="https://www.burnaby.ca/our-city/news/2024-07-19/burnaby-community-assembly-presents-recommendations-official-community" className={linkClass}>Burnaby</a> - Canada, <a href="https://ct-citizens-assembly.org/" className={linkClass}>Connecticut</a> - United States, <a href="https://www.demnext.org/action/vilnius" className={linkClass}>Vilnius</a> - Lithuania, <a href="https://healthydemocracy.org/petaluma-case-study/" className={linkClass}>Petaluma</a> - United States, <a href="https://oidp.net/en/practice.php?id=1388" className={linkClass}>Paris</a> - France, and many many more).</>,
+  },
+  {
+    label: "Public Involvement in AI Governance",
+    content: (
+      <ul className={listClass}>
+        <li><a href="https://www.noemamag.com/how-to-give-everyday-people-a-say-in-ai-governance/" className={linkClass}>How To Give Everyday People A Say In AI Governance</a> and <a href="https://www.noemamag.com/let-the-people-decide-the-pace-of-frontier-ai/" className={linkClass}>Let The People Set The Pace Of Frontier AI</a> (propose a standing global assembly of 1,000 people selected by lottery)</li>
+        <li><a href="https://oneproject.org/how-to-make-ai-serve-the-public/#section8" className={linkClass}>How to Make AI Serve the Public</a> (proposes a global AI authority in which citizens’ assemblies help decide what AI should serve and which risks are unacceptable)</li>
+        <li><a href="http://citizens-track.org/2026/report/" className={linkClass}>A Citizens Track on AI Governance: Alignment, Agency and Accountability</a> (proposes linking local deliberations and a periodic global citizens’ assembly to existing forums such as the UN Global Dialogue on AI Governance, so public input can inform decisions over time)</li>
+      </ul>
+    ),
+  },
+  {
+    label: "",
+    content: <>I built a <Link to="/blog/tech_(chatJTP)/sm_polarization_project" className={linkClass}>project aimed at disrupting echo chambers on social media</Link>, which builds a knowledge graph of arguments from Mastodon posts and, given a polarizing post, surfaces the range of perspectives other users have expressed on the topic.</>,
+  },
+  {
+    label: "",
+    content: <>I co-authored a <a href="https://aclanthology.org/2026.findings-eacl.310.pdf" className={linkClass}>paper on how language models explain toxicity judgments</a>, which evaluates whether an LLM's explanations for calling content toxic hold as sound arguments, using a criterion grounded in informal logic.</>,
+  },
+];
+
 const tabs = [
   {
     id: "professionally",
     label: "Professionally",
     content: (
-      <>
+      <NumberedNotes notes={proNotes}>
         <p className="text-sm text-gray-600 leading-relaxed">
-          I currently work as a software engineer at{" "}
-          <a href="https://trail-ml.com" className="underline hover:text-gray-900">
-            trail
-          </a>
-          , a Munich-based AI Governance start-up. I am interested in technical AI governance and policy. Specifically, in 
-          (a) how incoming tech regulations can be written in an ‘implementable’ way, and 
-          (b) how existing tech regulations should be translated to practice – going from what’s written in the policy to operationalizable/monitorable technical specifications. 
-          I am currently focused on how software can be built and used to facilitate this.
+          I currently work on the AI Governance team at <a href="https://www.collibra.com/#tabs-blade-tabs-4-data-governance" className={linkClass}>Collibra</a>, following its acquisition of <a href="https://trail-ml.com/" className={linkClass}>trail</a>, where I was founding engineer.
+          <br />
+          <br />
+          Working in AI governance, I became interested in how the public could be better involved in conversations around AI regulation. There are many cool organizations<NumberedNote n={1} /> and platforms<NumberedNote n={2} /> that focus on different ways to facilitate public deliberation – ranging from completely in-person (citizens assemblies<NumberedNote n={3} /> are a common example), completely online, or some mix of technically-mediated and face-to-face interactions – and more recently, there have been calls for more consultations like this in the context of AI governance<NumberedNote n={4} />.
+          <br />
+          <br />
+          I've also long been interested in topics like disrupting echo chambers on social media<NumberedNote n={5} /> and evaluating LLM reasoning in toxicity explanations<NumberedNote n={6} />. The throughline between this and my AI policy interest is coming up with ways to better facilitate technology-mediated conversations, for example by finding ways to represent different perspectives and find common ground between them. In the context of AI policy, I'm interested in how this can help conduct higher quality public consultations, and in the context of social media, in whether this could help reduce polarization and make online environments more conducive to conversations between groups of people whose views generally differ.
+
           <br />
           <br />
 
-          I graduated from <a href="https://discover.engineering.utoronto.ca/programs/engineering-programs/engineering-science/" className="underline hover:text-gray-900">Engineering Science</a> (Electrical and Computer
-          Engineering major) at the University of Toronto in 2024.
+          I previously studied <a href="https://discover.engineering.utoronto.ca/programs/engineering-programs/engineering-science/" className={linkClass}>Engineering Science</a> (Electrical and Computer Engineering major) at the University of Toronto.
         </p>
-      </>
+      </NumberedNotes>
     ),
   },
   {
@@ -102,13 +155,7 @@ const Home: React.FC = () => {
                 Hello! My name is Joanna.
               </h2>
               <p
-                className="typewriter mt-2 text-sm md:text-base text-gray-500"
-                style={
-                  {
-                    "--type-steps": 46,
-                    "--type-target": "46ch",
-                  } as React.CSSProperties
-                }
+                className="mt-2 text-sm md:text-base text-gray-500"
               >
                 Welcome to my little corner of the internet :)
               </p>
