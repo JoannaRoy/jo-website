@@ -72,11 +72,18 @@ const proNotes: Note[] = [
   },
   {
     label: "",
-    content: <>I built a <Link to="/blog/tech_(chatJTP)/sm_polarization_project" className={linkClass}>project aimed at disrupting echo chambers on social media</Link>, which builds a knowledge graph of arguments from Mastodon posts and, given a polarizing post, surfaces the range of perspectives other users have expressed on the topic.</>,
+    content: <>I built a <a href="https://smhr.utoronto.ca/inlight-toolkit-for-student-engagement-in-mental-health-research/" className={linkClass}>Inlight Toolkit for Student Engagement in Mental Health Research</a> - the idea is that students should be involved in mental health research being done for and about them, so this toolkit supports researchers in consulting and engaging students in their research projects. It is now a required part of Inlight's grant process.</>,
   },
   {
     label: "",
-    content: <>I co-authored a <a href="https://aclanthology.org/2026.findings-eacl.310.pdf" className={linkClass}>paper on how language models explain toxicity judgments</a>, which evaluates whether an LLM's explanations for calling content toxic hold as sound arguments, using a criterion grounded in informal logic.</>,
+    content: <>I built a <Link to="/blog/tech_(chatJTP)/sm_polarization_project" className={linkClass}>project aimed at disrupting echo chambers on social media</Link>, which builds a knowledge graph of arguments from Mastodon posts and, given a polarizing post, surfaces the range of perspectives other users have expressed on the topic.
+    <br />
+    <br />
+    I co-authored a <a href="https://aclanthology.org/2026.findings-eacl.310.pdf" className={linkClass}>paper on how language models explain toxicity judgments</a>, which came out of a project evaluating whether LLMs could be used to counteract toxic content on social media.
+    <br />
+    <br />
+    See the <Link to="/projects" className={linkClass}>projects page</Link> for more.
+    </>,
   },
 ];
 
@@ -90,11 +97,10 @@ const tabs = [
           I currently work on the AI Governance team at <a href="https://www.collibra.com/#tabs-blade-tabs-4-data-governance" className={linkClass}>Collibra</a>, following its acquisition of <a href="https://trail-ml.com/" className={linkClass}>trail</a>, where I was founding engineer.
           <br />
           <br />
-          Working in AI governance, I became interested in how the public could be better involved in conversations around AI regulation. There are many cool organizations<NumberedNote n={1} /> and platforms<NumberedNote n={2} /> that focus on different ways to facilitate public deliberation – ranging from completely in-person (citizens assemblies<NumberedNote n={3} /> are a common example), completely online, or some mix of technically-mediated and face-to-face interactions – and more recently, there have been calls for more consultations like this in the context of AI governance<NumberedNote n={4} />.
+          Working in AI governance, I became interested in how the public could be better involved in conversations around AI regulation. There are many cool organizations<NumberedNote n={1} /> and platforms<NumberedNote n={2} /> that focus on different ways to facilitate public deliberation – ranging from completely in-person (citizens assemblies<NumberedNote n={3} /> are a common example), completely online, or some mix of technically-mediated and face-to-face interactions – and more recently, there have been calls for more consultations like this in the context of AI governance<NumberedNote n={4} />. I previously worked on similar topics in the context of student mental health research at the University of Toronto<NumberedNote n={5} />. 
           <br />
           <br />
-          I've also long been interested in topics like disrupting echo chambers on social media<NumberedNote n={5} /> and evaluating LLM reasoning in toxicity explanations<NumberedNote n={6} />. The throughline between this and my AI policy interest is coming up with ways to better facilitate technology-mediated conversations, for example by finding ways to represent different perspectives and find common ground between them. In the context of AI policy, I'm interested in how this can help conduct higher quality public consultations, and in the context of social media, in whether this could help reduce polarization and make online environments more conducive to conversations between groups of people whose views generally differ.
-
+          I've also long been interested in topics like polarization on social media<NumberedNote n={6} />. The throughline between this and my AI policy interest is coming up with ways to better facilitate technology-mediated conversations, for example by finding ways to represent different perspectives and find common ground between them - whether that be to conduct higher quality public consultations, or to make online environments more conducive to conversations between groups of people whose views generally differ.
           <br />
           <br />
 
