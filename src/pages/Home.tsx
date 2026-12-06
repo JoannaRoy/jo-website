@@ -72,7 +72,7 @@ const proNotes: Note[] = [
   },
   {
     label: "",
-    content: <>I built a <a href="https://smhr.utoronto.ca/inlight-toolkit-for-student-engagement-in-mental-health-research/" className={linkClass}>Inlight Toolkit for Student Engagement in Mental Health Research</a> - the idea is that students should be involved in mental health research being done for and about them, so this toolkit supports researchers in consulting and engaging students in their research projects. It is now a required part of Inlight's grant process.</>,
+    content: <>I built a <a href="https://smhr.utoronto.ca/inlight-toolkit-for-student-engagement-in-mental-health-research/" className={linkClass}>Toolkit for Student Engagement in Mental Health Research</a> with Inlight at the University of Toronto - the idea is that students should be involved in mental health research being done for and about them, so this toolkit supports researchers in consulting and engaging them in their projects. It is now a required part of Inlight's grant process.</>,
   },
   {
     label: "",
@@ -94,17 +94,15 @@ const tabs = [
     content: (
       <NumberedNotes notes={proNotes}>
         <p className="text-sm text-gray-600 leading-relaxed">
-          I currently work on the AI Governance team at <a href="https://www.collibra.com/#tabs-blade-tabs-4-data-governance" className={linkClass}>Collibra</a>, following its acquisition of <a href="https://trail-ml.com/" className={linkClass}>trail</a>, where I was founding engineer.
+          I currently work on the AI Governance team at <a href="https://www.collibra.com/#tabs-blade-tabs-4-data-governance" className={linkClass}>Collibra</a>, following its acquisition of <a href="https://trail-ml.com/" className={linkClass}>trail</a>, where I was founding engineer. I previously studied <a href="https://discover.engineering.utoronto.ca/programs/engineering-programs/engineering-science/" className={linkClass}>Engineering Science</a> (Electrical and Computer Engineering major) at the University of Toronto.
           <br />
           <br />
-          Working in AI governance, I became interested in how the public could be better involved in conversations around AI regulation. There are many cool organizations<NumberedNote n={1} /> and platforms<NumberedNote n={2} /> that focus on different ways to facilitate public deliberation – ranging from completely in-person (citizens assemblies<NumberedNote n={3} /> are a common example), completely online, or some mix of technically-mediated and face-to-face interactions – and more recently, there have been calls for more consultations like this in the context of AI governance<NumberedNote n={4} />. I previously worked on similar topics in the context of student mental health research at the University of Toronto<NumberedNote n={5} />. 
+          Working in AI governance, I became interested in how the public could be better involved in conversations around AI regulation. There are many cool organizations<NumberedNote n={1} /> and platforms<NumberedNote n={2} /> that focus on different ways to facilitate public deliberation – ranging from completely in-person (citizens assemblies<NumberedNote n={3} /> are a common example), completely online, to some mix of technically-mediated and face-to-face interactions – and more recently, there have been calls for more consultations like this in the context of AI governance<NumberedNote n={4} />. I previously worked on similar topics in the context of student mental health research at the University of Toronto<NumberedNote n={5} />. 
           <br />
           <br />
           I've also long been interested in topics like polarization on social media<NumberedNote n={6} />. The throughline between this and my AI policy interest is coming up with ways to better facilitate technology-mediated conversations, for example by finding ways to represent different perspectives and find common ground between them - whether that be to conduct higher quality public consultations, or to make online environments more conducive to conversations between groups of people whose views generally differ.
           <br />
           <br />
-
-          I previously studied <a href="https://discover.engineering.utoronto.ca/programs/engineering-programs/engineering-science/" className={linkClass}>Engineering Science</a> (Electrical and Computer Engineering major) at the University of Toronto.
         </p>
       </NumberedNotes>
     ),
