@@ -5,8 +5,8 @@
   line-height: 1.5;
   font-weight: 400;
 
-  color-scheme: light dark;
-  color: rgba(0, 0, 0, 1);
+  color-scheme: light;
+  color: #000;
   background-color: var(--white);
 
   font-synthesis: none;
@@ -14,30 +14,40 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --pastel-purple: #b09af6;
-  --pastel-red: #f9c6e4;
-  --pastel-yellow: #fff9c0;
-  --pastel-green: #cff8ce;
-  --pastel-light-blue: #bff9f6;
-  --pastel-blue: #cce5ff;
-  --red: #cf3d6d;
-  --orange: #ec6e2e;
-  --yellow: #e6ae37;
-  --green: #2bd877;
-  --turquoise: #3cafb4;
-  --blue: #444cac;
-  --light-blue: #bfdee1;
-  --purple: #b869af;
+  --jungle-green: #05a870;
+  --light-gold: #FFF7C6;
+  --sunflower-gold: #f6b838;
+  --sky-reflection: #82b0d4;
+  --dark-amethyst: #2c0f57;
+  --rosy-copper: #c34832;
+  --petal-frost: #fedcf4;
+  --dusty-grape: #576096;
+  --link: var(--dusty-grape);
+
+  --pastel-purple: var(--petal-frost);
+  --pastel-red: var(--petal-frost);
+  --pastel-yellow: var(--light-gold);
+  --pastel-green: var(--sky-reflection);
+  --pastel-light-blue: var(--sky-reflection);
+  --pastel-blue: var(--sky-reflection);
+  --red: var(--rosy-copper);
+  --orange: var(--sunflower-gold);
+  --yellow: var(--sunflower-gold);
+  --green: var(--jungle-green);
+  --turquoise: var(--sky-reflection);
+  --blue: var(--dark-amethyst);
+  --light-blue: var(--sky-reflection);
+  --purple: var(--dark-amethyst);
   --white: #fffdee;
 }
 
 a {
   font-weight: 500;
-  color: var(--purple);
+  color: var(--link);
   text-decoration: inherit;
 }
 a:hover {
-  color: #535bf2;
+  color: var(--sky-reflection);
 }
 
 em,
@@ -106,11 +116,11 @@ button, a {
   h2 {
     font-size: medium;
     font-family: monospace;
-    color: black;
+    color: #000;
   }
 
   p {
-    color: black;
+    color: #000;
     font-family: monospace;
   }
 }
@@ -125,7 +135,7 @@ button, a {
   top: 0;
   left: 0;
   transform: none;
-  background: #f6ad55;
+  background: var(--sunflower-gold);
   height: 100%;
   width: 100%;
   border-radius: 2px;
@@ -176,7 +186,7 @@ button, a {
   top: 0;
   left: 0;
   transform: none;
-  background: #f6ad55;
+  background: var(--sunflower-gold);
   height: 100%;
   width: 100%;
   border-radius: 2px;

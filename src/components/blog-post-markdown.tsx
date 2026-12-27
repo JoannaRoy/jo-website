@@ -273,7 +273,7 @@ export const BlogPostMarkdown = ({ markdown, postSlug }: BlogPostMarkdownProps) 
         a: ({ children, href, ...props }) => (
           <a
             href={href}
-            className="text-purple hover:text-blue-800 underline wrap-break-word"
+            className="text-(--link) hover:text-(--sky-reflection) underline wrap-break-word"
             target={href?.startsWith("http") ? "_blank" : undefined}
             rel={href?.startsWith("http") ? "noopener noreferrer" : undefined}
             {...props}

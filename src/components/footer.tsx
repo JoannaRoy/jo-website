@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const Footer: React.FC = () => {
   return (
-    <div className="h-auto p-4 text-(--blue) flex flex-col items-center justify-center w-full bottom-0 left-0 right-0 mx-auto my-6 z-10">
+    <div className="h-auto p-4 text-black flex flex-col items-center justify-center w-full bottom-0 left-0 right-0 mx-auto my-6 z-10">
       <p className="text-center text-sm/6 max-w-full wrap-break-word">
         <span className="md:inline block mt-2 md:mt-0">
           email: joannaroy6[at]gmail[dot]com 
@@ -24,8 +24,8 @@ const Footer: React.FC = () => {
           </a>
         </span>
       </p>
-      <div className="mt-4 text-xs text-gray-500">
-        <Link to="/imprint" className="hover:underline hover:text-(--purple)">
+      <div className="mt-4 text-xs text-black/70">
+        <Link to="/imprint" className="hover:underline hover:text-(--sky-reflection)">
           Imprint
         </Link>
       </div>

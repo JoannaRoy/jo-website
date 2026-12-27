@@ -15,7 +15,7 @@ export function ScribbleBackground({
   strokeColours,
   opacity = 1,
 }: ScribbleBackgroundProps) {
-  const defaultStrokeColours = ["#6d5cf6", "#d7255f", "#0b8896"];
+  const defaultStrokeColours = ["#2c0f57", "#c34832", "#05a870"];
   const getStrokeColour = (idx: number) =>
     strokeColours?.[idx] ?? defaultStrokeColours[idx] ?? defaultStrokeColours[0];
 

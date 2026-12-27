@@ -3,17 +3,12 @@ import { ContentCard } from "@/components/content-card";
 import { PageGrid } from "@/components/item-grids";
 import { useBatchViewCounts } from "@/hooks/useBatchViewCounts";
 import { useSortToggle } from "@/hooks/useSortToggle";
-import { BlogContent } from "@/pages/blog/BlogContent";
+import { BlogContent, chapterColorMap } from "@/pages/blog/BlogContent";
 import { resolveBlogImageSrc } from "@/hooks/blogImages";
+import { FlowerRow } from "@/components/flower-row";
 
 const getPreviewImageUrl = (imageName: string) =>
   resolveBlogImageSrc(imageName, undefined);
-
-const chapterColorMap: Record<string, string> = {};
-const chapterColors = ["#f472b6", "#60a5fa", "#22c55e", "#fbbf24", "#a78bfa"];
-Object.keys(BlogContent).forEach((header, index) => {
-  chapterColorMap[header] = chapterColors[index % chapterColors.length];
-});
 
 type FeaturedArticle = {
   id: string;
@@ -37,7 +32,7 @@ const featuredArticles: FeaturedArticle[] = [
   },
 ];
 
-const getPreviewText = (content: string, maxLength = 100): string => {
+const getPreviewText = (content: string, maxLength = 200): string => {
   const text = content.replace(/\s+/g, " ").trim().replace(/^#+\s+.*/gm, "")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
     .replace(/[*_`#]/g, "")
@@ -56,7 +51,8 @@ const allPosts = [
     date: a.date,
     previewImage: a.previewImage,
     chapter: a.category,
-    chapterColor: "#fbbf24",
+    // chapterColor: "#F6B838",
+    chapterColor: "#82b0d4",
     chapterDescription: undefined,
     isFeatured: true,
     chapterOrder: -1,
@@ -107,49 +103,53 @@ const Blog = () => {
 
   return (
     <PageGrid columns={1}>
-      <div className="w-full px-3 sm:px-6 md:px-12 lg:px-20 py-2 md:py-3 overflow-x-hidden">
-        <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-10">
-          <h1 className="text-3xl md:text-5xl font-bold text-gray-900 tracking-tight">
-            Blog
-          </h1>
-          <SortToggle />
+      <div className="relative w-full overflow-hidden">
+        <div className="relative z-10 w-full px-12 sm:px-16 md:px-20 lg:px-28 py-2 md:py-3 overflow-x-hidden">
+          <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-10">
+            <h1 className="text-3xl md:text-5xl font-bold text-black tracking-tight">
+              Blog
+            </h1>
+            <SortToggle />
+          </div>
+
+          <div className="flex flex-col gap-3">
+            {sortedPosts.map((post) =>
+              post.isExternal ? (
+                <a key={post.slug} href={post.to} target="_blank" rel="noopener noreferrer">
+                  <ContentCard
+                    title={post.title}
+                    subtitle={post.date}
+                    image={post.previewImage ? getPreviewImageUrl(post.previewImage) : undefined}
+                    category={post.chapter}
+                    categoryColor={post.chapterColor}
+                    categoryTooltip={post.chapterDescription}
+                    isFeatured={post.isFeatured}
+                    description={post.preview}
+                  />
+                </a>
+              ) : (
+                <Link key={post.slug} to={post.to}>
+                  <ContentCard
+                    title={post.title}
+                    subtitle={post.date}
+                    image={post.previewImage ? getPreviewImageUrl(post.previewImage) : undefined}
+                    category={post.chapter}
+                    categoryColor={post.chapterColor}
+                    categoryTooltip={post.chapterDescription}
+                    isFeatured={post.isFeatured}
+                    description={post.preview}
+                    viewStats={{
+                      views: viewCounts[post.statsSlug] ?? 0,
+                      loading: viewsLoading,
+                    }}
+                  />
+                </Link>
+              )
+            )}
+          </div>
         </div>
 
-        <div className="flex flex-col gap-3">
-          {sortedPosts.map((post) =>
-            post.isExternal ? (
-              <a key={post.slug} href={post.to} target="_blank" rel="noopener noreferrer">
-                <ContentCard
-                  title={post.title}
-                  subtitle={post.date}
-                  image={post.previewImage ? getPreviewImageUrl(post.previewImage) : undefined}
-                  category={post.chapter}
-                  categoryColor={post.chapterColor}
-                  categoryTooltip={post.chapterDescription}
-                  isFeatured={post.isFeatured}
-                  description={post.preview}
-                />
-              </a>
-            ) : (
-              <Link key={post.slug} to={post.to}>
-                <ContentCard
-                  title={post.title}
-                  subtitle={post.date}
-                  image={post.previewImage ? getPreviewImageUrl(post.previewImage) : undefined}
-                  category={post.chapter}
-                  categoryColor={post.chapterColor}
-                  categoryTooltip={post.chapterDescription}
-                  isFeatured={post.isFeatured}
-                  description={post.preview}
-                  viewStats={{
-                    views: viewCounts[post.statsSlug] ?? 0,
-                    loading: viewsLoading,
-                  }}
-                />
-              </Link>
-            )
-          )}
-        </div>
+        <FlowerRow count={10} className="py-2 md:py-3" />
       </div>
     </PageGrid>
   );

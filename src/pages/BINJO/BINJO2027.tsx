@@ -25,7 +25,7 @@ const CustomStar = () => (
 
 export function BINJO2027() {
   return (
-    <div className="flex flex-col items-center justify-center p-4 binjo-smaller-text">
+    <div className="flex flex-col items-center justify-center p-4 binjo-smaller-text bg-(--white) rounded-2xl">
       <BinjoBoard
         data={data}
         title="BINJO"

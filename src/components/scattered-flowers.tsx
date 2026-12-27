@@ -17,6 +17,8 @@ interface ScatteredFlowersProps {
   sizeRange?: { min: number; max: number };
   seed?: number;
   className?: string;
+  edgeMax?: number;
+  topRange?: { min: number; max: number };
 }
 
 const defaultFlowers: FlowerConfig[] = [
@@ -42,9 +44,11 @@ export const ScatteredFlowers: React.FC<ScatteredFlowersProps> = ({
   sizeRange = { min: 40, max: 80 },
   seed = 42,
   className = "",
+  edgeMax = 30,
+  topRange = { min: 10, max: 90 },
 }) => {
   const isMobile = typeof window !== "undefined" && window.innerWidth < 768;
-  const mobileCount = Math.min(count, 6);
+  const mobileCount = Math.min(count, Math.max(6, Math.round(count / 2)));
   const mobileSizeRange = { min: 24, max: 48 };
 
   const generateFlowers = (): FlowerConfig[] => {
@@ -61,9 +65,9 @@ export const ScatteredFlowers: React.FC<ScatteredFlowersProps> = ({
 
     for (let i = 0; i < actualCount; i++) {
       const size = actualSizeRange.min + random(i, 1) * (actualSizeRange.max - actualSizeRange.min);
-      const top = `${10 + random(i, 2) * 80}%`;
+      const top = `${topRange.min + random(i, 2) * (topRange.max - topRange.min)}%`;
       const useLeft = random(i, 3) > 0.5;
-      const horizontalPos = `${5 + random(i, 4) * 25}%`;
+      const horizontalPos = `${2 + random(i, 4) * Math.max(edgeMax - 2, 1)}%`;
       const rotation = -60 + random(i, 5) * 120;
       const colour =colours[Math.floor(random(i, 6) * colours.length)];
 
@@ -86,7 +90,7 @@ export const ScatteredFlowers: React.FC<ScatteredFlowersProps> = ({
       {flowers.map(flower => (
         <svg
           key={flower.colour + flower.size + flower.top + flower.left + flower.right + flower.rotation}
-          className={`absolute ${className}`}
+          className={`absolute pointer-events-none ${className}`}
           style={{
             width: flower.size,
             height: flower.size,

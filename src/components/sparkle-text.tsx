@@ -2,7 +2,7 @@ import type React from "react";
 import { useRef, useState } from "react";
 
 /** One colour for every sparkle. */
-const COLOR = "var(--purple)";
+const COLOR = "var(--sunflower-gold)";
 /** Minimum time between sparkles while the mouse moves (higher = fewer). */
 const SPAWN_EVERY_MS = 45;
 const LIFETIME_MS = 700;

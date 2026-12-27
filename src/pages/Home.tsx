@@ -1,5 +1,6 @@
 import type React from "react";
 import { useState } from "react";
+import { FlowerRow } from "@/components/flower-row";
 import { PageGrid } from "@/components/item-grids.tsx";
 import { SparkleText } from "@/components/sparkle-text.tsx";
 import {
@@ -15,23 +16,33 @@ const exploreLinks = [
     to: "/blog",
     label: "Blog",
     description:
-      "Articles I've written about tech, projects, living abroad, and other misc topics.",
+      "Articles I've written about tech, projects, living abroad, and other topics.",
+    background: "bg-(--petal-frost)/90",
+    title: "text-black",
+    body: "text-black/80",
   },
   {
     to: "/projects",
     label: "Projects",
     description:
       "Coding, research, and other projects I've built or worked on.",
+    background: "bg-(--jungle-green)/80",
+    title: "text-black",
+    body: "text-black/80",
   },
   {
     to: "/binjo",
     label: "BINJO",
     description:
       "A card where I keep track of my bucket list items for the year.",
+    background: "bg-(--rosy-copper)/80",
+    title: "text-black",
+    body: "text-black/80",
   },
 ];
 
-const linkClass = "underline hover:text-gray-900";
+const linkClass = "underline hover:text-(--sky-reflection)";
+const panelLinkClass = "underline text-white hover:text-white/80";
 const listClass = "list-disc pl-4 space-y-1";
 
 const proNotes: Note[] = [
@@ -93,8 +104,8 @@ const tabs = [
     label: "Professionally",
     content: (
       <NumberedNotes notes={proNotes}>
-        <p className="text-sm text-gray-600 leading-relaxed">
-          I currently work on the AI Governance team at <a href="https://www.collibra.com/#tabs-blade-tabs-4-data-governance" className={linkClass}>Collibra</a>, following its acquisition of <a href="https://trail-ml.com/" className={linkClass}>trail</a>, where I was founding engineer. I previously studied <a href="https://discover.engineering.utoronto.ca/programs/engineering-programs/engineering-science/" className={linkClass}>Engineering Science</a> (Electrical and Computer Engineering major) at the University of Toronto.
+        <p className="text-sm text-black leading-relaxed">
+          I currently work on the AI Governance team at <a href="https://www.collibra.com/#tabs-blade-tabs-4-data-governance" className={panelLinkClass}>Collibra</a>, following its acquisition of <a href="https://trail-ml.com/" className={panelLinkClass}>trail</a>, where I was founding engineer. I previously studied <a href="https://discover.engineering.utoronto.ca/programs/engineering-programs/engineering-science/" className={panelLinkClass}>Engineering Science</a> (Electrical and Computer Engineering major) at the University of Toronto.
           <br />
           <br />
           Working in AI governance, I became interested in how the public could be better involved in conversations around AI regulation. There are many cool organizations<NumberedNote n={1} /> and platforms<NumberedNote n={2} /> that focus on different ways to facilitate public deliberation – ranging from completely in-person (citizens assemblies<NumberedNote n={3} /> are a common example), completely online, to some mix of technically-mediated and face-to-face interactions – and more recently, there have been calls for more consultations like this in the context of AI governance<NumberedNote n={4} />. I previously worked on similar topics in the context of student mental health research at the University of Toronto<NumberedNote n={5} />. 
@@ -112,7 +123,7 @@ const tabs = [
     label: "Personally",
     content: (
       <>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <p className="text-sm text-black leading-relaxed">
           I grew up in Canada but I'm currently living in Germany. I
           have a cat named Barney, and a guinea pig named Bonnie.
           I love running, hiking, cross-country skiing, and
@@ -128,7 +139,7 @@ const tabs = [
     label: "All the Rest",
     content: (
       <>
-        <p className="text-sm text-gray-600 leading-relaxed">
+        <p className="text-sm text-black leading-relaxed">
           Of course there is lots more to me than can be shown here! 
           If anything on this site is of interest to you,
           definitely reach out. I love meeting new people (and
@@ -150,36 +161,36 @@ const Home: React.FC = () => {
           <div className="flex flex-row items-center gap-8 md:gap-12 mb-6 md:my-14 z-10">
             <div className="flex items-center justify-center shrink-0">
               <img
-                src="/assets/jo.jpg"
+                src="/assets/jo.jpeg"
                 alt="jo"
                 className="h-32 md:h-48 max-w-full rounded-xl"
               />
             </div>
             <div className="flex flex-col gap-1 min-w-0 flex-1">
-              <h2 className="text-lg md:text-2xl font-semibold text-gray-900">
+              <h2 className="text-lg md:text-2xl font-semibold text-black">
                 <SparkleText>Hello! My name is Joanna.</SparkleText>
               </h2>
               <p
-                className="mt-2 text-sm md:text-base text-gray-500"
+                className="mt-2 text-sm md:text-base text-black/70"
               >
                 Welcome to my little corner of the internet :)
               </p>
             </div>
           </div>
-          <div className="border-b border-gray-300 mb-6 md:mb-8" />
+          <div className="border-b-2 border-black mb-6 md:mb-8" />
           <div className="flex flex-col md:flex-row w-full items-stretch gap-4 md:gap-4 max-w-full">
 
-              <div className="relative z-10 flex flex-col md:flex-row flex-1 px-3 py-2 sm:px-4 sm:py-3 md:px-6 md:py-3 gap-3 md:gap-8 bg-blue-50/70 border border-gray-300 rounded-lg">
+              <div className="relative z-10 flex flex-col md:flex-row flex-1 px-3 py-2 sm:px-4 sm:py-3 md:px-6 md:py-3 gap-3 md:gap-8 bg-(--light-gold) border-2 border-black rounded-lg">
               <div className="flex flex-row md:flex-col gap-1 shrink-0 mt-2">
                 {tabs.map((tab) => (
                   <button
                     key={tab.id}
                     type="button"
                     onClick={() => setActiveTab(tab.id)}
-                    className={`text-left text-xs sm:text-sm leading-relaxed px-2 sm:px-3 py-1 md:py-2 rounded transition-colors whitespace-nowrap ${
+                    className={`text-left text-xs sm:text-sm leading-relaxed px-2 sm:px-3 py-3 md:py-3 my-1 md:my-1 rounded transition-colors whitespace-nowrap ${
                       activeTab === tab.id
-                        ? "text-gray-900 font-medium bg-blue-100"
-                        : "text-gray-400 hover:text-gray-600"
+                        ? "text-black font-medium bg-(--sunflower-gold) border-2 border-black/30"
+                        : "bg-(--light-gold) border-2 border-black/30 text-black/70 hover:text-black"
                     }`}
                   >
                     {tab.label}
@@ -198,17 +209,18 @@ const Home: React.FC = () => {
               <Link
                 key={link.to}
                 to={link.to}
-                className="group flex flex-col gap-1 p-3 md:p-4 rounded-lg border border-gray-300 bg-gray-100/60 hover:bg-gray-100/90 hover:border-gray-400 transition-colors no-underline"
+                className={`group flex flex-col gap-1 p-3 md:p-4 rounded-lg border-2 border-black ${link.background} hover:border-black/40 transition-colors no-underline`}
               >
-                <span className="text-sm md:text-base font-medium text-gray-900 group-hover:text-(--purple) transition-colors">
+                <span className={`text-sm md:text-base font-bold ${link.title}`}>
                   {link.label} →
                 </span>
-                <span className="text-xs md:text-sm text-gray-600 leading-snug">
+                <span className={`text-xs md:text-sm leading-snug ${link.body}`}>
                   {link.description}
                 </span>
               </Link>
             ))}
           </div>
+          <FlowerRow count={20} />
         </div>
       </PageGrid>
     </div>

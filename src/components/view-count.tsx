@@ -6,7 +6,7 @@ interface ViewCountProps {
 
 export const ViewCount = ({ views, loading, className }: ViewCountProps) => {
   return (
-    <div className={`text-xs md:text-sm text-gray-500 font-medium ${className ?? ""}`}>
+    <div className={`text-xs md:text-sm text-black/60 font-medium ${className ?? ""}`}>
       {loading ? "Loading views..." : `${views} views`}
     </div>
   );

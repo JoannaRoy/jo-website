@@ -5,15 +5,16 @@ interface FlowerRowProps {
   colours?: string[];
   centerColour?: string;
   size?: "sm" | "md" | "lg";
+  variant?: "fill" | "outline";
   className?: string;
 }
 
-
 export const FlowerRow: React.FC<FlowerRowProps> = ({
   count = 15,
-  colours = ["#f87171", "#93c5fd", "#f9a8d4"],
-  centerColour = "#fef3c7",
+  colours = ["#c34832", "#82b0d4", "#05a870", "#f6b838", "#fedcf4"],
+  centerColour = "#fffdee",
   size = "md",
+  variant = "fill",
   className = "",
 }) => {
   const isMobile = typeof window !== "undefined" && window.innerWidth < 768;
@@ -27,24 +28,30 @@ export const FlowerRow: React.FC<FlowerRowProps> = ({
 
   return (
     <div className={`flex justify-between items-center w-full py-8 md:py-12 px-4 ${className}`}>
-      {Array.from({ length: displayCount }).map((_, index) => (
-        <svg
-          key={`${index}-${colours[index % colours.length]}`}
-          className={`${sizeClasses[size]} shrink-0`}
-          viewBox="0 0 300 300"
-          aria-hidden="true"
-          style={{
-            fill: colours[index % colours.length],
-          }}
-        >
-          <circle cx="50" cy="20" r="20" />
-          <circle cx="20" cy="40" r="20" />
-          <circle cx="80" cy="40" r="20" />
-          <circle cx="30" cy="75" r="20" />
-          <circle cx="70" cy="75" r="20" />
-          <circle cx="50" cy="50" r="15" fill={centerColour} />
-        </svg>
-      ))}
+      {Array.from({ length: displayCount }).map((_, index) => {
+        const colour = colours[index % colours.length];
+        const outline = variant === "outline";
+        return (
+          <svg
+            key={`${index}-${colour}`}
+            className={`${sizeClasses[size]} shrink-0`}
+            viewBox={outline ? "0 0 100 100" : "0 0 300 300"}
+            aria-hidden="true"
+            style={{
+              fill: outline ? "none" : colour,
+              stroke: outline ? colour : undefined,
+              strokeWidth: outline ? 6 : undefined,
+            }}
+          >
+            <circle cx="50" cy="20" r="20" />
+            <circle cx="20" cy="40" r="20" />
+            <circle cx="80" cy="40" r="20" />
+            <circle cx="30" cy="75" r="20" />
+            <circle cx="70" cy="75" r="20" />
+            <circle cx="50" cy="50" r="15" fill={outline ? "none" : centerColour} />
+          </svg>
+        );
+      })}
     </div>
   );
 };

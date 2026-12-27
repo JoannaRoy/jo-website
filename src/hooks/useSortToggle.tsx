@@ -14,7 +14,7 @@ export const useSortToggle = ({ options, defaultOption }: UseSortToggleProps) =>
   const [sortBy, setSortBy] = useState(defaultOption || options[0]?.id || "");
 
   const SortToggle = () => (
-    <div className="flex flex-wrap gap-1 text-xs sm:text-sm text-gray-500 shrink-0">
+    <div className="flex flex-wrap gap-1 text-xs sm:text-sm text-black/60 shrink-0">
       <span>sort by:</span>
       {options.map((option, index) => (
         <span key={option.id} className="flex items-center">
@@ -22,7 +22,7 @@ export const useSortToggle = ({ options, defaultOption }: UseSortToggleProps) =>
           <button
             type="button"
             onClick={() => setSortBy(option.id)}
-            className={sortBy === option.id ? "text-gray-900 font-medium" : "hover:text-gray-700"}
+            className={sortBy === option.id ? "text-black font-medium" : "hover:text-black"}
           >
             {option.label}
           </button>

@@ -33,19 +33,19 @@ const ConsentBanner = () => {
   if (!visible) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 w-full z-500 p-4 px-6 bg-white/95 backdrop-blur-sm border-t-2 border-[var(--blue)] shadow-lg">
+    <div className="fixed bottom-0 left-0 right-0 w-full z-500 p-4 px-6 bg-(--white)/95 backdrop-blur-sm border-t-2 border-black shadow-lg">
       <div className="w-full flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="text-sm text-center sm:text-left min-w-0">
-          <span className="block text-xs text-gray-800 mb-1">
+          <span className="block text-xs text-black mb-1">
             This site does not use cookies or collect any personally-identifyable data, but it does use anonymized analytics to see which pages people visit most often. It's more than okay to opt-out anytime! 
           </span>
-          <span className="block text-xs text-gray-500">
+          <span className="block text-xs text-black/70">
             I'm asking because of the{" "}
             <a
               href="https://gdpr.eu/"
               target="_blank"
               rel="noopener noreferrer"
-              className="underline hover:text-[--purple]"
+              className="underline hover:text-[var(--sky-reflection)]"
             >
               GDPR
             </a>
@@ -54,7 +54,7 @@ const ConsentBanner = () => {
               href="https://digital-strategy.ec.europa.eu/en/policies/eprivacy-regulation"
               target="_blank"
               rel="noopener noreferrer"
-              className="underline hover:text-[var(--purple)]"
+              className="underline hover:text-[var(--sky-reflection)]"
             >
               ePrivacy Directive
             </a>
@@ -65,14 +65,14 @@ const ConsentBanner = () => {
           <button
             type="button"
             onClick={handleAccept}
-            className="px-4 py-2 text-sm bg-[var(--blue)] text-white rounded-md hover:opacity-90 transition-opacity"
+            className="px-4 py-2 text-sm bg-[var(--dark-amethyst)] text-white rounded-md hover:opacity-90 transition-opacity"
           >
             yes 👍
           </button>
           <button
             type="button"
             onClick={handleDecline}
-            className="px-4 py-2 text-sm border border-[var(--blue)] text-[var(--blue)] rounded-md hover:bg-gray-100 transition-colors"
+            className="px-4 py-2 text-sm border border-black text-black rounded-md hover:bg-(--sky-reflection)/40 transition-colors"
           >
             no 👎
           </button>

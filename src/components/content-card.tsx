@@ -23,6 +23,16 @@ type ContentCardProps = {
   viewStats?: { views: number; loading: boolean };
 };
 
+export const lightenCategoryColor = (color?: string) => {
+  if (!color) return "var(--light-gold)";
+  return `color-mix(in srgb, ${color} 80%, var(--white))`;
+};
+
+export const faintCategoryColor = (color?: string) => {
+  if (!color) return "var(--white)";
+  return `color-mix(in srgb, ${color} 20%, var(--white))`;
+};
+
 export const CategoryTag = ({
   label,
   color,
@@ -37,8 +47,11 @@ export const CategoryTag = ({
   className?: string;
 }) => (
   <span
-    className={`group/tag relative inline-flex items-center gap-1 w-fit text-xs px-2 py-0.5 rounded ${tooltip ? "cursor-help" : ""} ${className}`}
-    style={{ color: color || "#6b7280", backgroundColor: color ? `${color}25` : "#e5e7eb" }}
+    className={`group/tag relative inline-flex items-center gap-1 w-fit text-xs px-2 py-0.5 rounded border-2 border-black/30 ${tooltip ? "cursor-help" : ""} ${className}`}
+    style={{  
+      color: "black",
+      backgroundColor: `color-mix(in srgb, ${color} 20%, var(--white))`,
+    }}
   >
     {isFeatured && <span>★</span>}
     {label}
@@ -80,25 +93,25 @@ export const ContentCard = ({
 
   return (
     <article
-      className={`group p-4 md:p-5 rounded-lg border border-gray-300 ${isExpandable ? "cursor-pointer hover:border-gray-400" : ""} transition-colors`}
-      style={categoryColor ? { backgroundColor: `${categoryColor}18` } : undefined}
+      className={`group p-4 md:p-5 rounded-lg border-2 border-black hover:border-black/60 ${isExpandable ? "cursor-pointer" : ""} transition-colors`}
+      style={{ backgroundColor: lightenCategoryColor(categoryColor) }}
       onClick={isExpandable ? handleToggle : undefined}
       onKeyDown={isExpandable ? handleKeyDown : undefined}
       tabIndex={isExpandable ? 0 : undefined}
     >
-      <div className="flex items-start gap-3 sm:gap-4">
+      <div className="flex flex-col sm:flex-row items-stretch sm:items-start gap-3 sm:gap-4">
         {image && (
           <img
             src={image}
             alt={title}
-            className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 object-cover rounded-md shrink-0"
+            className="w-full h-40 sm:w-64 sm:h-32 md:w-80 md:h-40 object-cover shrink-0 sm:self-center border border-black"
           />
         )}
 
         <div className="flex flex-col grow min-w-0">
           <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1 sm:gap-3 mb-1">
             <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 flex-wrap min-w-0">
-              <h3 className="text-sm md:text-lg font-semibold text-gray-900 break-words">
+              <h3 className="text-sm md:text-lg font-semibold text-black break-words">
                 {title}
               </h3>
               {links && links.length > 0 && (
@@ -110,7 +123,7 @@ export const ContentCard = ({
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={(e) => e.stopPropagation()}
-                      className="text-xs font-medium px-2 py-1 rounded bg-gray-100 text-gray-600 hover:bg-gray-200 hover:text-gray-900 transition-colors"
+                      className="text-xs font-medium px-2 py-1 rounded border-2 border-black/30 bg-(--white)/70 text-black hover:bg-(--white) transition-colors"
                     >
                       {link.label} ↗
                     </a>
@@ -119,7 +132,7 @@ export const ContentCard = ({
               )}
             </div>
             {(subtitle || viewStats) && (
-              <div className="flex flex-col items-end gap-0.5 shrink-0 text-xs text-gray-500">
+              <div className="flex flex-col items-end gap-0.5 shrink-0 text-xs text-black/60">
                 {subtitle && <span>{subtitle}</span>}
                 {viewStats && (
                   <ViewCount
@@ -146,7 +159,7 @@ export const ContentCard = ({
               {tags.map((tag) => (
                 <span
                   key={tag}
-                  className="text-xs text-gray-500 bg-gray-100 px-2 py-0.5 rounded"
+                  className="text-xs text-black/70 bg-(--white)/70 border-2 border-black/30 px-2 py-0.5 rounded"
                 >
                   {tag}
                 </span>
@@ -155,8 +168,8 @@ export const ContentCard = ({
           )}
 
           {description && (
-            <div className="pt-4 mt-2 border-t border-gray-200 overflow-hidden">
-              <div className="text-xs sm:text-sm text-gray-600 leading-relaxed prose prose-sm max-w-none break-words prose-a:text-[var(--purple)] prose-a:no-underline hover:prose-a:underline">
+            <div className="pt-4 mt-2 border-t-2 border-black/20 overflow-hidden">
+              <div className="text-xs sm:text-sm text-black/80 leading-relaxed prose prose-sm max-w-none break-words prose-a:text-[var(--link)] hover:prose-a:text-[var(--sky-reflection)] prose-a:no-underline hover:prose-a:underline">
                 <ReactMarkdown>{description}</ReactMarkdown>
               </div>
             </div>
@@ -171,8 +184,8 @@ export const ContentCard = ({
                 transition={{ duration: 0.3, ease: "easeInOut" }}
                 className="overflow-hidden"
               >
-                <div className="pt-4 mt-4 border-t border-gray-200">
-                  <div className="text-sm text-gray-600 leading-relaxed prose prose-sm max-w-none prose-a:text-[var(--purple)] prose-a:no-underline hover:prose-a:underline">
+                <div className="pt-4 mt-4 border-t-2 border-black/20">
+                  <div className="text-sm text-black/80 leading-relaxed prose prose-sm max-w-none prose-a:text-[var(--link)] hover:prose-a:text-[var(--sky-reflection)] prose-a:no-underline hover:prose-a:underline">
                     <ReactMarkdown>{expandableContent}</ReactMarkdown>
                   </div>
                 </div>
@@ -181,7 +194,7 @@ export const ContentCard = ({
           </AnimatePresence>
 
           {isExpandable && (
-            <span className="text-xs text-gray-500 mt-3 group-hover:text-gray-700 transition-colors">
+            <span className="text-xs text-black/60 mt-3 group-hover:text-black transition-colors">
               {isExpanded ? "↑ show less" : "↓ read more"}
             </span>
           )}

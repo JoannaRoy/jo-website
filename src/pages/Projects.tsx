@@ -1,12 +1,13 @@
 import { ContentCard } from "@/components/content-card";
+import { FlowerRow } from "@/components/flower-row";
 import { PageGrid } from "@/components/item-grids";
 import { useSortToggle } from "@/hooks/useSortToggle";
 import { AllProjects } from "@/pages/projects/ProjectContent";
 
 const categoryColorMap: Record<string, string> = {
-  "Coding Projects": "#f472b6",
-  "Research": "#60a5fa",
-  "Other": "#22c55e",
+  "Coding Projects": "#FCEE93",
+  "Research": "#c34832",
+  "Other": "#05A870",
 };
 
 const categoryOrder = ["Coding Projects", "Research", "Other"];
@@ -55,6 +56,8 @@ const Projects = () => {
           ))}
         </div>
       </div>
+
+      <FlowerRow count={10}/>
     </PageGrid>
   );
 };

@@ -161,14 +161,24 @@ const StarOverlay = styled.span`
   justify-content: center;
 `;
 
-const CellTooltip = styled(Tooltip)`
+const CellTooltip = styled(Tooltip)<{ $offset?: boolean; $align?: "left" | "center" | "right" }>`
   position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  
   word-break: break-word;
   overflow-wrap: break-word;
+  ${(props) => {
+    const align = props.$align ?? "center";
+    const x = align === "left" ? "0" : align === "right" ? "auto" : "50%";
+    const right = align === "right" ? "0" : "auto";
+    const y = props.$offset ? "0" : "50%";
+    const translateX = align === "center" ? "-50%" : "0";
+    const translateY = props.$offset ? "calc(-100% - 0.35rem)" : "-50%";
+    return `
+    left: ${x};
+    right: ${right};
+    top: ${y};
+    transform: translate(${translateX}, ${translateY});
+  `;
+  }}
 `;
 
 const DefaultStar = styled.svg`
@@ -259,9 +269,12 @@ export function BinjoBoard({
 
         <Grid>
           {normalizedData.slice(0, 25).map((item, index) => {
-            const showOverflow = 
-              (item.completed !== 100 && (hoveredItem?.item === item.item || clickedItem?.item === item.item)) ||
-              (item.completed === 100 && hoveredItem?.item === item.item && !!item.annotation);
+            const isHovered = hoveredItem?.item === item.item;
+            const isClicked = clickedItem?.item === item.item;
+            const showAnnotation = !!item.annotation && (isHovered || isClicked);
+            const showOverflow =
+              (item.completed !== 100 && (isHovered || isClicked)) ||
+              showAnnotation;
             return (
               <Cell
                 key={index}
@@ -288,11 +301,16 @@ export function BinjoBoard({
 
               {item.completed === 100 && <StarOverlay>{renderStar()}</StarOverlay>}
 
-              {item.completed === 100 && hoveredItem?.item === item.item && item.annotation && (
-                <CellTooltip>{item.annotation}</CellTooltip>
+              {showAnnotation && (
+                <CellTooltip
+                  $offset={item.completed !== 100}
+                  $align={index % 5 <= 1 ? "left" : index % 5 >= 3 ? "right" : "center"}
+                >
+                  {item.annotation}
+                </CellTooltip>
               )}
 
-              {item.completed !== 100 && hoveredItem?.item === item.item && (
+              {item.completed !== 100 && isHovered && (
                 <ChartOverlay key={`chart-hover-${item.item}-${hoverTimestamp}`} $isMobile={false}>
                   <PieChart
                     completed={item.completed}

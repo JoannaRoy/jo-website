@@ -49,6 +49,21 @@ export const blogFolderByLegacy: Record<string, string> = Object.fromEntries(
     .map((row) => [row.legacy_folder, row.folder])
 );
 
+const chapterColors = [
+  "#FEDCF4", // Petal Frost -- cup o jo
+  "#c34832", // Rosy Copper -- jog with a blog
+  "#F6B838", // Light Gold -- tech
+  "#05a870", // Jungle Green -- lists
+  "#82b0d4", // Sky Reflection -- kartoffel
+];
+
+export const chapterColorMap: Record<string, string> = Object.fromEntries(
+  metadataRows.map((row, index) => [
+    row.folder,
+    chapterColors[index % chapterColors.length],
+  ])
+);
+
 const markdownFiles = import.meta.glob("../../content/blog/*/*.md", {
   query: "?raw",
   import: "default",

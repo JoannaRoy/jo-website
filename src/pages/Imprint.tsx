@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 const Imprint = () => {
   return (
     <div className="max-w-3xl mx-auto px-6 py-12">
-      <h1 className="text-3xl font-bold text-[var(--blue)] mb-8 font-adventure">
+      <h1 className="text-3xl font-bold text-black mb-8 font-adventure">
         Imprint (Impressum)
       </h1>
 
@@ -36,7 +36,7 @@ const Imprint = () => {
         </p>
       </section>
 
-      <section className="mb-8 p-4 bg-blue-50/70 border border-gray-300 rounded-lg">
+      <section className="mb-8 p-4 bg-(--light-gold) border border-black/20 rounded-lg">
         <h2 className="text-xl font-semibold mb-3 text-black">
           Privacy (Datenschutz)
         </h2>
@@ -49,7 +49,7 @@ const Imprint = () => {
             href="https://vercel.com/analytics"
             target="_blank"
             rel="noopener noreferrer"
-            className="underline hover:text-[var(--purple)]"
+            className="underline hover:text-[var(--sky-reflection)]"
           >
             Vercel Analytics
           </a>
@@ -63,7 +63,7 @@ const Imprint = () => {
             href="https://vercel.com/legal/privacy-policy"
             target="_blank"
             rel="noopener noreferrer"
-            className="underline hover:text-[var(--purple)]"
+            className="underline hover:text-[var(--sky-reflection)]"
           >
             Vercel's Privacy Policy
           </a>
@@ -75,7 +75,7 @@ const Imprint = () => {
             href="https://gdpr.eu/"
             target="_blank"
             rel="noopener noreferrer"
-            className="underline hover:text-[var(--purple)]"
+            className="underline hover:text-[var(--sky-reflection)]"
           >
             GDPR
           </a>
@@ -138,7 +138,7 @@ const Imprint = () => {
       <div className="mt-12 pt-6 border-t border-gray-200">
         <Link
           to="/"
-          className="text-[var(--purple)] hover:underline"
+          className="text-[var(--link)] hover:underline hover:text-[var(--sky-reflection)]"
         >
           ← Back to Home
         </Link>

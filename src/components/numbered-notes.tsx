@@ -106,7 +106,7 @@ export const NumberedNote: React.FC<{ n: number }> = ({ n }) => {
             }
           }}
           className={`no-underline px-0.5 rounded ${
-            open ? "text-gray-900 bg-blue-100" : "text-gray-500 hover:text-gray-900"
+            open ? "text-black bg-(--light-gold)" : "text-white/80 hover:text-white"
           }`}
         >
           {n}
@@ -121,9 +121,9 @@ export const NumberedNote: React.FC<{ n: number }> = ({ n }) => {
             onMouseEnter={show}
             onMouseLeave={hideSoon}
             style={{ position: "absolute", top: pos.top, left: pos.left, width: pos.width }}
-            className="z-50 p-3 rounded-lg border border-gray-300 bg-white shadow-md text-xs text-gray-600 leading-relaxed"
+            className="z-50 p-3 rounded-lg border border-black/20 bg-(--white) shadow-md text-xs text-black/80 leading-relaxed"
           >
-            <div className="font-medium text-gray-900 mb-1">{note.label}</div>
+            <div className="font-medium text-black mb-1">{note.label}</div>
             {note.content}
           </div>,
           document.body,

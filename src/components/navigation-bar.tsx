@@ -9,11 +9,11 @@ const navItems = [
 
 const NavBar: React.FC = () => {
   return (
-    <nav className="sticky top-0 z-50 w-full bg-(--white)/90 backdrop-blur-sm border-b border-gray-200">
+    <nav className="sticky top-0 z-50 w-full bg-(--white)/90 backdrop-blur-sm border-b border-black/20">
       <div className="flex items-center justify-between w-full px-4 sm:px-8 md:px-12 lg:px-16 py-3">
         <Link
           to="/"
-          className="group flex items-center gap-2 font-bold! text-sm sm:text-base text-black! no-underline tracking-tight hover:text-(--purple)! transition-colors"
+          className="group flex items-center gap-2 font-bold! text-sm sm:text-base text-black! no-underline tracking-tight hover:text-(--sky-reflection)! transition-colors"
           aria-label="Home"
         >
           <img
@@ -29,10 +29,10 @@ const NavBar: React.FC = () => {
               to={item.to}
               className={({ isActive }) =>
                 [
-                  "text-sm sm:text-base font-bold! px-3 sm:px-4 py-1.5 rounded-md border transition-colors no-underline",
+                  "text-sm sm:text-base font-bold! px-3 sm:px-4 py-1.5 rounded-md border-2 border-black transition-colors no-underline",
                   isActive
-                    ? "text-black! bg-black/10 border-black/25"
-                    : "text-black! bg-black/5 border-black/15 hover:bg-black/10 hover:border-black/25",
+                    ? "text-black! bg-(--sunflower-gold)"
+                    : "text-black/80! bg-(--sky-reflection) hover:border-black/35",
                 ].join(" ")
               }
             >
