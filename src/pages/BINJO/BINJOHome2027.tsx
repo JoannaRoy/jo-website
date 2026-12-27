@@ -4,6 +4,7 @@ import { FlowerRow } from "@/components/flower-row";
 import { PlainBox } from "@/components/item-box";
 import { PageGrid } from "@/components/item-grids";
 import { BINJO2027 } from "@/pages/BINJO/BINJO2027";
+import { SparkleText } from "@/components/sparkle-text";
 
 const BINJOHome2027: React.FC = () => {
   return (
@@ -17,19 +18,19 @@ const BINJOHome2027: React.FC = () => {
                 className="w-[90%] md:w-[30%] mx-4 md:mx-24 mt-8 md:mt-0"
               >
                 <h1 className="mb-4 md:mt-8 text-xl md:text-2xl font-bold text-center">
-                  Welcome to my new years resolution BINJO
+                  <SparkleText>Welcome to my new years resolution BINJO</SparkleText>
                 </h1>
                 <p className="text-center text-sm md:text-base p-2 md:p-0">
-                  This card shows my bucket list items for 2027. The goal
+                  <SparkleText>This card shows my bucket list items for 2027. The goal
                   is to complete as many of them as I can, and every time I get a
-                  binjo (a full row / column / diagonal), I do something fun :)
+                  binjo (a full row / column / diagonal), I do something fun :)</SparkleText>
                 </p>
                 <div className="text-center mt-4">
                   <Link 
                     to="/binjo-archive" 
                     className="text-(--link) hover:text-(--sky-reflection) underline"
                   >
-                    View the BINJO Archive →
+                    <SparkleText>View the BINJO Archive →</SparkleText>
                   </Link>
                 </div>
               </PlainBox>

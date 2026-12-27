@@ -17,9 +17,9 @@ const NavBar: React.FC = () => {
           aria-label="Home"
         >
           <img
-            src="/jo.png"
+            src="/smiley.png"
             alt=""
-            className="h-6 w-6 sm:h-7 sm:w-7 transition-transform duration-300 group-hover:rotate-12"
+            className="h-10 w-10 md:h-11 md:w-11 transition-transform duration-300 group-hover:rotate-12"
           />
         </Link>
         <div className="flex items-center gap-2 sm:gap-3">

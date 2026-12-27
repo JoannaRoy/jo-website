@@ -3,9 +3,10 @@ import { useRef, useState } from "react";
 
 /** One colour for every sparkle. */
 const COLOR = "var(--sunflower-gold)";
-/** Minimum time between sparkles while the mouse moves (higher = fewer). */
-const SPAWN_EVERY_MS = 45;
-const LIFETIME_MS = 700;
+/** Minimum time between sparkle bursts while the mouse moves (higher = fewer). */
+const SPAWN_EVERY_MS = 5;
+const SPARKLES_PER_SPAWN = 1;
+const LIFETIME_MS = 10000;
 
 type Sparkle = { id: number; x: number; y: number; size: number; drift: number };
 
@@ -24,15 +25,18 @@ export const SparkleText: React.FC<{ children: React.ReactNode }> = ({ children 
     lastSpawn.current = now;
 
     const rect = e.currentTarget.getBoundingClientRect();
-    const s: Sparkle = {
+    const spawned: Sparkle[] = Array.from({ length: SPARKLES_PER_SPAWN }, () => ({
       id: nextId.current++,
-      x: e.clientX - rect.left + rand(-4, 4),
-      y: e.clientY - rect.top + rand(-4, 4),
-      size: rand(5, 9),
-      drift: rand(-6, 6),
-    };
-    setSparkles((prev) => [...prev, s]);
-    window.setTimeout(() => setSparkles((prev) => prev.filter((p) => p.id !== s.id)), LIFETIME_MS);
+      x: e.clientX - rect.left + rand(-8, 8),
+      y: e.clientY - rect.top + rand(-8, 8),
+      size: rand(5, 11),
+      drift: rand(-10, 10),
+    }));
+    setSparkles((prev) => [...prev, ...spawned]);
+    window.setTimeout(
+      () => setSparkles((prev) => prev.filter((p) => !spawned.some((s) => s.id === p.id))),
+      LIFETIME_MS,
+    );
   };
 
   return (
