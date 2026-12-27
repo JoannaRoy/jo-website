@@ -30,7 +30,7 @@ const categoryMeta: Record<string, { displayName: string; color: string }> = {
   other: { displayName: "Other", color: "bg-green-400/60" },
 };
 
-const markdownFiles = import.meta.glob("../../project_data/*/*.md", {
+const markdownFiles = import.meta.glob("../../content/projects/*/*.md", {
   query: "?raw",
   import: "default",
   eager: true,
@@ -39,7 +39,7 @@ const markdownFiles = import.meta.glob("../../project_data/*/*.md", {
 export const AllProjects: Project[] = Object.entries(markdownFiles).map(
   ([filePath, raw]) => {
     const { data, content } = matter(raw as string);
-    const category = filePath.replace("../../project_data/", "").split("/")[0];
+    const category = filePath.replace("../../content/projects/", "").split("/")[0];
 
     const meta = categoryMeta[category] ?? {
       displayName: category,

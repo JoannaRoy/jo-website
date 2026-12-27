@@ -6,7 +6,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { ReactFlowProvider } from "@xyflow/react";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import App from "@/App.tsx";
-import BINJOHome2026 from "@/pages/BINJO/BINJOHome2026";
+import BINJOHome2027 from "@/pages/BINJO/BINJOHome2027";
 import BINJOArchive from "@/pages/BINJO/binjo_archive/BINJOArchive";
 import Blog from "@/pages/blog/BlogHome.tsx";
 import BlogPost from "@/pages/blog/BlogPost.tsx";
@@ -40,7 +40,7 @@ const router = createBrowserRouter([
       },
       {
         path: "binjo",
-        element: <BINJOHome2026 />,
+        element: <BINJOHome2027 />,
       },
       {
         path: "binjo-archive/:year?",

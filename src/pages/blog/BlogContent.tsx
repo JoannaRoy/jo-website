@@ -2,7 +2,7 @@ import matter from "gray-matter";
 import { Buffer } from "buffer";
 import Papa from "papaparse";
 
-import blogMetadataCsv from "../../blog_data/blog_metadata.csv?raw";
+import blogMetadataCsv from "../../content/blog/blog_metadata.csv?raw";
 
 
 const TRUE = "true";
@@ -49,7 +49,7 @@ export const blogFolderByLegacy: Record<string, string> = Object.fromEntries(
     .map((row) => [row.legacy_folder, row.folder])
 );
 
-const markdownFiles = import.meta.glob("../../blog_data/*/*.md", {
+const markdownFiles = import.meta.glob("../../content/blog/*/*.md", {
   query: "?raw",
   import: "default",
   eager: true,
@@ -61,10 +61,10 @@ const unsortedContent = Object.entries(markdownFiles).reduce(
       return acc;
     }
     const { data, content: markdownContent } = matter(content as string);
-    const header = filePath.replace("../../blog_data/", "").split("/")[0];
+    const header = filePath.replace("../../content/blog/", "").split("/")[0];
     const metadata = header ? metadataByFolder[header] : undefined;
     const formattedHeader = header ? header.replace(/_/g, " ") : "";
-    const slug = filePath.replace("../../blog_data/", "").replace(".md", "");
+    const slug = filePath.replace("../../content/blog/", "").replace(".md", "");
     const filename = slug.split("/").slice(1).join("/");
     const statsSlug = metadata?.legacy_folder
       ? `${metadata.legacy_folder}/${filename}`

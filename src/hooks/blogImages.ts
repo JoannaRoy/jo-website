@@ -1,5 +1,5 @@
 const rawModules = import.meta.glob(
-  "../blog_data/preview_images/**/*.{png,jpg,jpeg,gif,webp,mp4,webm}",
+  "../content/blog/preview_images/**/*.{png,jpg,jpeg,gif,webp,mp4,webm}",
   {
     eager: true,
     query: "?url",
@@ -7,7 +7,7 @@ const rawModules = import.meta.glob(
   },
 ) as Record<string, string>;
 
-const PREFIX = "../blog_data/preview_images/";
+const PREFIX = "../content/blog/preview_images/";
 
 const urlByKey = new Map<string, string>();
 for (const [path, url] of Object.entries(rawModules)) {

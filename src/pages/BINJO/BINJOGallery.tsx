@@ -3,10 +3,12 @@ import { PictureCard } from "@/components/picture-card";
 import { TabScroll } from "@/components/tab-scroll";
 import { humanizeId, stripExtension } from "@/hooks/media";
 
-const allPictureFiles = import.meta.glob("@/gallery_data/**/*.{jpg,jpeg,png,gif,webp}", {
+const allPictureFiles = import.meta.glob("@/content/binjo/gallery_data/**/*.{jpg,jpeg,png,gif,webp}", {
   eager: true,
   import: "default"
 }) as Record<string, string>;
+
+const GALLERY_MARKER = "/gallery_data/";
 
 interface GalleryStructure {
   [folderName: string]: { id: string; src: string; alt: string }[];
@@ -22,14 +24,14 @@ interface BINJOGalleryProps {
 }
 
 export const BINJOGallery = ({ 
-  year = 2026,
+  year = 2027,
   title = "BINJO Gallery",
   subtitle = "Photos documenting various binjo items.",
   gradientFrom = "from-purple-200",
   gradientVia = "via-purple-200",
   gradientTo = "to-pink-300"
 }: BINJOGalleryProps) => {
-  const yearPrefix = `/gallery_data/${year}/`;
+  const yearPrefix = `${GALLERY_MARKER}${year}/`;
   
   const pictureFiles = Object.entries(allPictureFiles).filter(([path]) => 
     path.includes(yearPrefix)
@@ -37,8 +39,8 @@ export const BINJOGallery = ({
 
   const galleryByFolder = pictureFiles.reduce(
     (acc: GalleryStructure, [path, url]) => {
-      const parts = path.split('/');
-      const folderName = parts[4];
+      const relativePath = path.split(GALLERY_MARKER)[1] ?? "";
+      const folderName = relativePath.split("/")[1] ?? "";
       const filename = stripExtension(path.split('/').pop() ?? "");
       
       if (!acc[folderName]) {

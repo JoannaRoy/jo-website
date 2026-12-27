@@ -1,5 +1,5 @@
 import { BinjoBoard, parseBinjoCsv, WOW } from "react-binjo";
-import rawCsv from "@/blog_data/2025_binjo_progress.csv?raw";
+import rawCsv from "@/content/binjo/2025_binjo_progress.csv?raw";
 
 const data = parseBinjoCsv(rawCsv);
 

@@ -17,7 +17,7 @@ const TORONTO: [number, number] = [-79.3832, 43.6532];
 const MUNICH: [number, number] = [11.582, 48.1351];
 const SLUG = "tips-for-moving";
 
-const movingToGermanyImages = import.meta.glob("@/blog_data/preview_images/moving_to_germany/*.{jpg,jpeg,png,gif,webp}", {
+const movingToGermanyImages = import.meta.glob("@/content/blog/preview_images/moving_to_germany/*.{jpg,jpeg,png,gif,webp}", {
   eager: true,
   import: "default",
 }) as Record<string, string>;
