@@ -104,7 +104,7 @@ const Blog = () => {
   return (
     <PageGrid columns={1}>
       <div className="relative w-full overflow-hidden">
-        <div className="relative z-10 w-full px-12 sm:px-16 md:px-20 lg:px-28 py-2 md:py-3 overflow-x-hidden">
+        <div className="relative z-10 w-full px-4 sm:px-8 md:px-20 lg:px-28 py-2 md:py-3 overflow-x-hidden">
           <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-10">
             <h1 className="text-3xl md:text-5xl font-bold text-black tracking-tight">
               Blog

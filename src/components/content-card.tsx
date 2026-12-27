@@ -114,22 +114,6 @@ export const ContentCard = ({
               <h3 className="text-sm md:text-lg font-semibold text-black break-words">
                 {title}
               </h3>
-              {links && links.length > 0 && (
-                <div className="flex flex-wrap gap-2">
-                  {links.map((link) => (
-                    <a
-                      key={link.url}
-                      href={link.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={(e) => e.stopPropagation()}
-                      className="text-xs font-medium px-2 py-1 rounded border-2 border-black/30 bg-(--white)/70 text-black hover:bg-(--white) transition-colors"
-                    >
-                      {link.label} ↗
-                    </a>
-                  ))}
-                </div>
-              )}
             </div>
             {(subtitle || viewStats) && (
               <div className="flex flex-col items-end gap-0.5 shrink-0 text-xs text-black/60">
@@ -197,6 +181,26 @@ export const ContentCard = ({
             <span className="text-xs text-black/60 mt-3 group-hover:text-black transition-colors">
               {isExpanded ? "↑ show less" : "↓ read more"}
             </span>
+          )}
+
+          {links && links.length > 0 && (
+            <div className="pt-3 mt-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="text-xs text-black/70">links:</span>
+                {links.map((link) => (
+                  <a
+                    key={link.url}
+                    href={link.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    className="text-xs font-medium px-2 py-1 rounded border-2 border-black/30 bg-(--white)/70 text-black hover:bg-(--white) transition-colors"
+                  >
+                    {link.label} ↗
+                  </a>
+                ))}
+              </div>
+            </div>
           )}
         </div>
       </div>

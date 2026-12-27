@@ -33,7 +33,7 @@ const BlogPost = () => {
   return (
     <PageGrid columns={1}>
       <div className="relative w-full max-w-full min-w-0 overflow-hidden">
-        <div className="relative z-10 w-full max-w-full min-w-0 overflow-x-hidden px-12 sm:px-16 md:px-20 lg:px-28 py-6 md:py-8">
+        <div className="relative z-10 w-full max-w-full min-w-0 overflow-x-hidden px-4 sm:px-8 md:px-20 lg:px-28 py-6 md:py-8">
           <button
             onClick={handleBackClick}
             className="mb-6 flex items-center gap-2 text-gray-700 hover:text-gray-900 transition-all hover:translate-x-[-4px] duration-200 group"
@@ -43,7 +43,7 @@ const BlogPost = () => {
             <span className="text-base md:text-lg font-semibold">Back to Blog</span>
           </button>
           <div
-            className="rounded-lg border-2 border-black px-4 py-5 sm:px-6 sm:py-6 md:px-8 md:py-8"
+            className="rounded-lg border-2 border-black px-3 py-4 sm:px-6 sm:py-6 md:px-8 md:py-8"
             style={{ backgroundColor: faintCategoryColor(chapterColor) }}
           >
             <div className="mb-4 flex flex-col md:flex-row items-start md:items-center justify-between gap-2 md:gap-3">
