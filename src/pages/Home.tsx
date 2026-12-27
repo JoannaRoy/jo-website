@@ -105,10 +105,10 @@ const tabs = [
     content: (
       <NumberedNotes notes={proNotes}>
         <p className="text-sm text-black leading-relaxed">
-          I currently work on the AI Governance team at <a href="https://www.collibra.com/#tabs-blade-tabs-4-data-governance" className={panelLinkClass}>Collibra</a> (through its acquisition of <a href="https://trail-ml.com/" className={panelLinkClass}>trail</a>). I previously studied <a href="https://discover.engineering.utoronto.ca/programs/engineering-programs/engineering-science/" className={panelLinkClass}>Engineering Science</a>, in the Electrical and Computer Engineering major, at the University of Toronto.
+          I am currently a software engineer on the AI Governance team at <a href="https://www.collibra.com/#tabs-blade-tabs-4-data-governance" className={panelLinkClass}>Collibra</a> (through its recent acquisition of <a href="https://trail-ml.com/" className={panelLinkClass}>trail</a>). I previously studied <a href="https://discover.engineering.utoronto.ca/programs/engineering-programs/engineering-science/" className={panelLinkClass}>Engineering Science</a>, in the Electrical and Computer Engineering major, at the University of Toronto.
           <br />
           <br />
-          Working in AI governance, I became interested in how the public could be better involved in conversations around AI regulation. There are many cool organizations<NumberedNote n={1} /> and platforms<NumberedNote n={2} /> that focus on different ways to facilitate public deliberation – ranging from completely in-person (citizens assemblies<NumberedNote n={3} /> are a common example), completely online, to some mix of technically-mediated and face-to-face interactions – and more recently, there have been calls for more consultations like this in the context of AI governance<NumberedNote n={4} />. I previously worked on similar topics in the context of student mental health research at the University of Toronto<NumberedNote n={5} />. 
+          Outside of this, I am also interested in how the public can be more involved in conversations around AI regulation. There are many cool organizations<NumberedNote n={1} /> and platforms<NumberedNote n={2} /> that focus on different ways to facilitate public deliberation – ranging from completely in-person (citizens assemblies<NumberedNote n={3} /> are a common example), completely online, to some mix of technically-mediated and face-to-face interactions – and more recently, there have been calls for more consultations like this in the context of AI governance<NumberedNote n={4} />. I previously worked on similar topics in the context of student mental health research at the University of Toronto<NumberedNote n={5} />. 
           <br />
           <br />
           I've also long been interested in topics like polarization on social media<NumberedNote n={6} />. The throughline between this and my AI policy interest is coming up with ways to better facilitate technology-mediated conversations, for example by finding ways to represent different perspectives and find common ground between them - whether that be to conduct higher quality public consultations, or to make online environments more conducive to conversations between groups of people whose views generally differ.
@@ -171,9 +171,9 @@ const Home: React.FC = () => {
                 <SparkleText>Hello! My name is Joanna.</SparkleText>
               </h2>
               <p
-                className="mt-2 text-sm md:text-base text-black/70"
+                className="mt-2 hidden md:block text-sm md:text-base text-black/70"
               >
-                Welcome to my little corner of the internet :)
+                <SparkleText>Welcome to my little corner of the internet :)</SparkleText>
               </p>
             </div>
           </div>
@@ -181,13 +181,13 @@ const Home: React.FC = () => {
           <div className="flex flex-col md:flex-row w-full items-stretch gap-4 md:gap-4 max-w-full">
 
               <div className="relative z-10 flex flex-col md:flex-row flex-1 px-3 py-2 sm:px-4 sm:py-3 md:px-6 md:py-3 gap-3 md:gap-8 bg-(--light-gold) border-2 border-black rounded-lg">
-              <div className="flex flex-row md:flex-col gap-1 shrink-0 mt-2">
+              <div className="flex flex-row md:flex-col justify-center md:justify-start gap-1 shrink-0 mt-2">
                 {tabs.map((tab) => (
                   <button
                     key={tab.id}
                     type="button"
                     onClick={() => setActiveTab(tab.id)}
-                    className={`text-left text-xs sm:text-sm leading-relaxed px-2 sm:px-3 py-3 md:py-3 my-1 md:my-1 rounded transition-colors whitespace-nowrap ${
+                    className={`inline-flex items-center justify-center text-center text-xs px-1 py-3 mx-0.5 my-1 md:px-2 md:mx-1 rounded transition-colors whitespace-nowrap ${
                       activeTab === tab.id
                         ? "text-black font-medium bg-(--sunflower-gold) border-2 border-black/30"
                         : "bg-(--light-gold) border-2 border-black/30 text-black/70 hover:text-black"

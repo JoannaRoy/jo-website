@@ -5,9 +5,9 @@ import { useSortToggle } from "@/hooks/useSortToggle";
 import { AllProjects } from "@/pages/projects/ProjectContent";
 
 const categoryColorMap: Record<string, string> = {
-  "Coding Projects": "#FCEE93",
-  "Research": "#c34832",
-  "Other": "#05A870",
+  "Coding Projects": "#FEDCF4",
+  "Research": "#05A870",
+  "Other": "#c34832",
 };
 
 const categoryOrder = ["Coding Projects", "Research", "Other"];
