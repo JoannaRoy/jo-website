@@ -1,0 +1,44 @@
+import type React from "react";
+import { Link } from "react-router-dom";
+import { FlowerRow } from "@/components/flower-row";
+import { PlainBox } from "@/components/item-box";
+import { PageGrid } from "@/components/item-grids";
+import { BINJO2027 } from "@/pages/BINJO/BINJO2027";
+
+const BINJOHome2027: React.FC = () => {
+  return (
+    <div>
+      <PageGrid columns={1} style={{ alignItems: "left" }}>
+        <div className="flex flex-col w-full min-h-screen py-8">
+          <FlowerRow count={20} colours={["#82b0d4", "#2C0F57", "#f6b838", "#fedcf4"]}/>
+          <div className="flex flex-col md:flex-row justify-center items-center w-full flex-1">
+            <PlainBox 
+              className="w-[90%] md:w-[30%] mx-4 md:mx-24 mt-8 md:mt-0"
+            >
+              <h1 className="mb-4 md:mt-8 text-xl md:text-2xl font-bold text-center">
+                Welcome to my new years resolution BINJO!
+              </h1>
+              <p className="text-center text-sm md:text-base p-2 md:p-0">
+                This card shows all of my bucket list items for 2027. The goal
+                is to complete as many of them as I can, and every time I get a
+                binjo (a full row / column / diagonal filled up), I do something fun.
+              </p>
+              <div className="text-center mt-4">
+                <Link 
+                  to="/binjo-archive" 
+                  className="text-(--link) hover:text-(--sky-reflection) underline"
+                >
+                  View BINJO Archive →
+                </Link>
+              </div>
+            </PlainBox>
+            <BINJO2027 />
+          </div>
+          <FlowerRow count={20} colours={["#82b0d4", "#2C0F57", "#f6b838", "#fedcf4"]}/>
+        </div>
+      </PageGrid>
+    </div>
+  );
+};
+
+export default BINJOHome2027;

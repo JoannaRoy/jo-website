@@ -4,8 +4,9 @@ import { Link, useParams } from "react-router-dom";
 import { PlainBox } from "@/components/item-box";
 import { PageGrid } from "@/components/item-grids";
 import BINJOHome2025 from "@/pages/BINJO/binjo_archive/2025/BINJOHome2025";
+import BINJOHome2026 from "@/pages/BINJO/binjo_archive/2026/BINJOHome2026";
 
-const archiveYears = [2025];
+const archiveYears = [2026, 2025];
 
 const BINJOArchive: React.FC = () => {
   const urlYear = useParams().year;
@@ -14,6 +15,8 @@ const BINJOArchive: React.FC = () => {
 
   const renderYearContent = (year: number) => {
     switch (year) {
+      case 2026:
+        return <BINJOHome2026 />;
       case 2025:
         return <BINJOHome2025 />;
       default:
@@ -35,7 +38,7 @@ const BINJOArchive: React.FC = () => {
             <div className="text-center mb-4">
               <Link 
                 to="/binjo" 
-                className="text-blue-600 hover:text-blue-800 underline"
+                className="text-(--link) hover:text-(--sky-reflection) underline"
               >
                 ← Back to current BINJO
               </Link>
@@ -52,8 +55,8 @@ const BINJOArchive: React.FC = () => {
                 }}
                 className={`px-6 py-3 rounded-lg font-semibold transition-all duration-200 ${
                   selectedYear === year 
-                    ? "bg-purple-400 text-white shadow-lg scale-105" 
-                    : "bg-purple-200 text-gray-700 hover:bg-purple-300 hover:shadow-md"
+                    ? "bg-(--dark-amethyst) text-(--white) shadow-lg scale-105" 
+                    : "bg-(--sky-reflection)/50 text-black hover:bg-(--petal-frost) hover:shadow-md"
                 }`}
               >
                 {year}

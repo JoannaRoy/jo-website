@@ -27,9 +27,9 @@ export const BINJOGallery = ({
   year = 2027,
   title = "BINJO Gallery",
   subtitle = "Photos documenting various binjo items.",
-  gradientFrom = "from-purple-200",
-  gradientVia = "via-purple-200",
-  gradientTo = "to-pink-300"
+  gradientFrom = "from-(--sky-reflection)",
+  gradientVia = "via-(--petal-frost)",
+  gradientTo = "to-(--light-gold)"
 }: BINJOGalleryProps) => {
   const yearPrefix = `${GALLERY_MARKER}${year}/`;
   
