@@ -1448,7 +1448,7 @@ character-reference-invalid@^2.0.0:
   resolved "https://registry.npmjs.org/character-reference-invalid/-/character-reference-invalid-2.0.1.tgz"
   integrity sha512-iBZ4F4wRbyORVsu0jPV7gXkOsGYjGHPmAyv+HiHG8gi5PtC9KI2j1+v8/tlibRvjoWX027ypmG/n0HtO5t7unw==
 
-chart.js@^4.1.1, chart.js@^4.4.1, chart.js@^4.4.8:
+chart.js@^4.1.1, chart.js@^4.4.8:
   version "4.5.1"
   resolved "https://registry.npmjs.org/chart.js/-/chart.js-4.5.1.tgz"
   integrity sha512-GIjfiT9dbmHRiYi6Nl2yFCq7kkwdkp1W/lp2J99rX0yo9tgJGn3lKQATztIjb5tVtevcBtIdICNWqlq5+E8/Pw==
@@ -3648,7 +3648,7 @@ p-locate@^5.0.0:
   dependencies:
     p-limit "^3.0.2"
 
-papaparse@^5.4.1, papaparse@^5.5.2:
+papaparse@^5.5.2:
   version "5.5.3"
   resolved "https://registry.npmjs.org/papaparse/-/papaparse-5.5.3.tgz"
   integrity sha512-5QvjGxYVjxO59MGU2lHVYpRWBBtKHnlIAcSe1uNFCkkptUh63NFRj0FJQm7nR67puEruUci/ZkjmEFrjCAyP4A==
@@ -3799,24 +3799,12 @@ queue-microtask@^1.2.2:
   resolved "https://registry.npmjs.org/queue-microtask/-/queue-microtask-1.2.3.tgz"
   integrity sha512-NuaNSa6flKT5JaSYQzJok04JzTL1CA6aGhv5rfLW3PgqA+M2ChpZQnAC8h8i4ZFkBS8X5RqkDBHA7r4hej3K9A==
 
-react-binjo@^1.0.17:
-  version "1.0.17"
-  resolved "https://registry.npmjs.org/react-binjo/-/react-binjo-1.0.17.tgz"
-  integrity sha512-qcpJAB/tKxhqs4c8AbqPwAN2ipk3WmOWhWAh72y7K4iAYOQ/7i8kftH6lQ2Av3UE+jx3URPMnEWWiHFfJNgikw==
-  dependencies:
-    chart.js "^4.4.1"
-    papaparse "^5.4.1"
-    react-chartjs-2 "^5.2.0"
-    react-confetti "^6.1.0"
-    react-custom-roulette "^1.4.1"
-    styled-components "^6.1.8"
-
-react-chartjs-2@^5.2.0, react-chartjs-2@^5.3.0:
+react-chartjs-2@^5.3.0:
   version "5.3.1"
   resolved "https://registry.npmjs.org/react-chartjs-2/-/react-chartjs-2-5.3.1.tgz"
   integrity sha512-h5IPXKg9EXpjoBzUfyWJvllMjG2mQ4EiuHQFhms/AjUm0XSZHhyRy2xVmLXHKrtcdrPO4mnGqRtYoD0vp95A0A==
 
-react-confetti@^6.1.0, react-confetti@^6.2.3:
+react-confetti@^6.2.3:
   version "6.4.0"
   resolved "https://registry.npmjs.org/react-confetti/-/react-confetti-6.4.0.tgz"
   integrity sha512-5MdGUcqxrTU26I2EU7ltkWPwxvucQTuqMm8dUz72z2YMqTD6s9vMcDUysk7n9jnC+lXuCPeJJ7Knf98VEYE9Rg==
@@ -4264,7 +4252,7 @@ style-to-object@1.0.14:
   dependencies:
     inline-style-parser "0.2.7"
 
-styled-components@^6.1.15, styled-components@^6.1.8:
+styled-components@^6.1.15:
   version "6.3.11"
   resolved "https://registry.npmjs.org/styled-components/-/styled-components-6.3.11.tgz"
   integrity sha512-opzgceGlQ5rdZdGwf9ddLW7EM2F4L7tgsgLn6fFzQ2JgE5EVQ4HZwNkcgB1p8WfOBx1GEZP3fa66ajJmtXhSrA==

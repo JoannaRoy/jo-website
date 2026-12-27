@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 import path from "path";
 
 // https://vite.dev/config/
-export default defineConfig(({ mode }) => ({
+export default defineConfig({
   plugins: [react()],
   base: "/",
   server: {
@@ -17,9 +17,6 @@ export default defineConfig(({ mode }) => ({
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
-      ...(mode === "development" && {
-        "react-binjo": path.resolve(__dirname, "../react-binjo/src"),
-      }),
     },
   },
   build: {
@@ -45,4 +42,4 @@ export default defineConfig(({ mode }) => ({
       '@redis/time-series'
     ]
   }
-}));
+});
