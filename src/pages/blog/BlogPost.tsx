@@ -33,15 +33,6 @@ const BlogPost = () => {
   return (
     <PageGrid columns={1}>
       <div className="relative w-full max-w-full min-w-0 overflow-hidden">
-        <ScatteredFlowers
-          count={28}
-          colours={["#82b0d4", "#2C0F57", "#f6b838", "#fedcf4", "#c34832", "#05a870"]}
-          centerColour="#fffdee"
-          edgeMax={7}
-          topRange={{ min: 1, max: 99 }}
-          sizeRange={{ min: 24, max: 40 }}
-          opacity={0.8}
-        />
         <div className="relative z-10 w-full max-w-full min-w-0 overflow-x-hidden px-12 sm:px-16 md:px-20 lg:px-28 py-6 md:py-8">
           <button
             onClick={handleBackClick}

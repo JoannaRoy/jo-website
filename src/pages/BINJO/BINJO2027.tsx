@@ -9,7 +9,7 @@ const customColours = {
   remaining: "#82b0d4",
   cellEven: "#fedcf4",
   cellOdd: "#82b0d4",
-  centerCell: "bg-(--light-gold)",
+  centerCell: "#fffdee",
 };
 
 const customFonts = {
