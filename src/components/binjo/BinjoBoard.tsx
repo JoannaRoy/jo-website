@@ -140,7 +140,7 @@ const ItemLabel = styled.span<{ $textLength: number }>`
   overflow-wrap: break-word;
   max-width: 95%;
   max-height: 95%;
-  line-height: 1;
+  line-height: 1.3;
   display: block;
 
   @media (min-width: 768px) {
@@ -161,24 +161,22 @@ const StarOverlay = styled.span`
   justify-content: center;
 `;
 
-const CellTooltip = styled(Tooltip)<{ $offset?: boolean; $align?: "left" | "center" | "right" }>`
+const CellTooltip = styled(Tooltip)<{ $offset?: boolean }>`
   position: absolute;
+  left: 50%;
+  text-align: center;
   word-break: break-word;
   overflow-wrap: break-word;
-  ${(props) => {
-    const align = props.$align ?? "center";
-    const x = align === "left" ? "0" : align === "right" ? "auto" : "50%";
-    const right = align === "right" ? "0" : "auto";
-    const y = props.$offset ? "0" : "50%";
-    const translateX = align === "center" ? "-50%" : "0";
-    const translateY = props.$offset ? "calc(-100% - 0.35rem)" : "-50%";
-    return `
-    left: ${x};
-    right: ${right};
-    top: ${y};
-    transform: translate(${translateX}, ${translateY});
-  `;
-  }}
+  ${(props) =>
+    props.$offset
+      ? `
+    top: 0;
+    transform: translate(-50%, calc(-100% - 0.35rem));
+  `
+      : `
+    top: 50%;
+    transform: translate(-50%, -50%);
+  `}
 `;
 
 const DefaultStar = styled.svg`
@@ -302,10 +300,7 @@ export function BinjoBoard({
               {item.completed === 100 && <StarOverlay>{renderStar()}</StarOverlay>}
 
               {showAnnotation && (
-                <CellTooltip
-                  $offset={item.completed !== 100}
-                  $align={index % 5 <= 1 ? "left" : index % 5 >= 3 ? "right" : "center"}
-                >
+                <CellTooltip $offset={item.completed !== 100}>
                   {item.annotation}
                 </CellTooltip>
               )}

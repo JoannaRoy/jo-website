@@ -20,7 +20,7 @@ const BINJOHome2027: React.FC = () => {
                   Welcome to my new years resolution BINJO
                 </h1>
                 <p className="text-center text-sm md:text-base p-2 md:p-0">
-                  This card shows all of my bucket list items for 2027. The goal
+                  This card shows my bucket list items for 2027. The goal
                   is to complete as many of them as I can, and every time I get a
                   binjo (a full row / column / diagonal), I do something fun :)
                 </p>
@@ -29,7 +29,7 @@ const BINJOHome2027: React.FC = () => {
                     to="/binjo-archive" 
                     className="text-(--link) hover:text-(--sky-reflection) underline"
                   >
-                    View BINJO Archive →
+                    View the BINJO Archive →
                   </Link>
                 </div>
               </PlainBox>
