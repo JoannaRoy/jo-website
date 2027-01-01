@@ -103,13 +103,16 @@ const BlogVideo = ({
   if (driveId) {
     return (
       <figure className="mx-auto my-4 md:my-6" style={videoStyle}>
-        <iframe
-          src={`https://drive.google.com/file/d/${driveId}/preview`}
-          title={caption || "Google Drive video"}
-          className="block aspect-video w-full rounded-lg border border-gray-200"
-          loading="lazy"
-          allowFullScreen
-        />
+        {/* Drive's mobile controls overflow small frames. Scale the entire player with them. */}
+        <div className="drive-player overflow-hidden rounded-lg bg-black">
+          <iframe
+            src={`https://drive.google.com/file/d/${driveId}/preview`}
+            title={caption || "Google Drive video"}
+            className="block h-full w-full"
+            loading="lazy"
+            allowFullScreen
+          />
+        </div>
         <figcaption className="mt-2 text-center text-sm">
           <a href={resolved} target="_blank" rel="noopener noreferrer" className="text-(--link) underline">
             Watch {caption || "video"} on Google Drive

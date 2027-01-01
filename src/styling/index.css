@@ -322,3 +322,24 @@ button, a {
 html:has(dialog[aria-label="Photo viewer"]:modal) {
   overflow: hidden;
 }
+
+.drive-player {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  container-type: inline-size;
+}
+
+@container (width < 720px) {
+  .drive-player > iframe {
+    width: 200%;
+    height: 200%;
+    transform: scale(.5);
+    transform-origin: top left;
+  }
+}
+
+@media (width < 540px) {
+  .drive-player {
+    min-height: 220px;
+  }
+}

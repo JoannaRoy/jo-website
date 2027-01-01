@@ -5,7 +5,7 @@ preview image: "2026_in_review/56.webp"
 description: "A year of firsts, from presenting at ICML in Seoul to climbing the Zugspitze and growing cucumbers on my balcony."
 ---
 
-It’s that time of year where jo is running around trying to complete as many binjo items as possible before time runs out. Among my remaining 2026 items are to write one more blog article, so here is a (first-of-its-kind on j-roy.com) year in review post 🙂
+It’s that time of year where jo is running around trying to complete as many binjo items as possible before time runs out. Among my remaining 2026 items is to write one more blog article, so here is a (first-of-its-kind on j-roy.com) year in review post 🙂
 
 … this post became kinda ridiculously long, haha. Pick and choose to read what you wish 😄 For me, it was fun to write & reminisce!
 
@@ -63,9 +63,9 @@ And some photos with the other volunteers :)
 
 ## Outdoor Adventures
 
-### April 3-6: Hiking through Morocco 🇲🇦
+### April 3-6: Walking trip through Morocco 🇲🇦
 
-When my good friend and top-tier travel buddy, Thérèse, suggested we try a hiking trip through Morocco, I was admittedly a bit skeptical as I had never done an organized / group trip like it before. But boy was I was pleasantly surprised!
+When my good friend and top-tier travel buddy, Thérèse, suggested we try a walking trip through Morocco, I was admittedly a bit skeptical as I had never done an organized / group trip like it before. But boy was I was pleasantly surprised!
 
 This was a women’s trip, so in addition to being only girls, we got to meet many inspiring Amazigh women. Our tour was led by Chaimae, who was so smart and talented and wise, and honestly wound up feeling more like a big sister than a tour guide by the end of the trip (thats us in the picture below 👭!). We started in Marrakech and visited four villages (Bou Tharar → Agouti → Rbat Village → Issoumar → back to Bou Tharar), hiking between each. Chaimae introduced us to her friends at each stop, and taught us about their traditions, food, dances, and so much more. I firmly believe that she helped us see much more of the beauty in the country, as compared to if we had gone on our own, and I felt so welcomed and inspired by everyone we visited.
 
@@ -75,7 +75,7 @@ The highlight of the trip for me was meeting this little goat who we called Lenn
 
 ![Dog on the rocky trail](23.webp) ![Sitting with a dog](24.webp) ![Dog looking over the valley](25.webp) 
 
-Hiking trips always give lots of time to ponder, and this one was no different. It came at a time when I had a lot on my mind, so this was very welcomed, and I just remember feeling very happy and grateful by the end of the trip. On the whole, it was a once-in-a-lifetime experience and one of the most beautiful things I’ve done!
+Long walks/hikes always give lots of time to ponder, and this trip was no different. It came at a time when I had a lot on my mind, so this was very welcomed, and I just remember feeling very happy and grateful by the end of the trip. On the whole, it was a once-in-a-lifetime experience and one of the most beautiful things I’ve done!
 
 Just after the trip, I made this video to remember it ☀️
 
