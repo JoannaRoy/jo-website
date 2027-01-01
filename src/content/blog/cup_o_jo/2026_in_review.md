@@ -35,7 +35,7 @@ As someone who is currently a software engineer, I thought I might feel like an 
 
 I got to know people in academia who were interested in similar topics as me, had a really lovely reuniting with my former thesis supervisor, and even got to know some other research-oriented engineers (the selfie below was just after a lovely convo with two of them :). It’s like I was exploding with things that, before this event, had only floated around in my head, and now I finally got to share my excitement with other people. Overall, I was so so grateful to trail for having given me this opportunity.
 
-![ICML auditorium](5.webp) ![Conference selfie](6.webp) ![ICML 2026 sign](7.webp) ![Presenting our poster](8.webp)
+![Presenting our poster](8.webp) ![ICML 2026 sign](7.webp) ![Conference selfie](6.webp) ![ICML auditorium](5.webp) 
 
 ### October 28-30: Mozilla Festival, Barcelona 🇪🇸
 

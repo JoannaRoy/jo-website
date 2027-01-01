@@ -2,6 +2,7 @@ import { defaultSchema } from "hast-util-sanitize";
 import {
   Children,
   isValidElement,
+  useEffect,
   useRef,
   useState,
   type ImgHTMLAttributes,
@@ -158,6 +159,71 @@ const BlogVideo = ({
   );
 };
 
+type PhotoGroup = {
+  photos: { src: string; alt: string }[];
+  index: number;
+};
+
+const PhotoViewer = ({ group, onClose }: { group: PhotoGroup; onClose: () => void }) => {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const start = useRef<{ x: number; y: number } | null>(null);
+  const [index, setIndex] = useState(group.index);
+  const count = group.photos.length;
+  const move = (step: number) => setIndex(i => (i + step + count) % count);
+
+  useEffect(() => {
+    const el = dialog.current!;
+    el.showModal();
+    return () => el.close();
+  }, []);
+
+  return (
+    <dialog
+      ref={dialog}
+      aria-label="Photo viewer"
+      className="fixed inset-0 m-0 h-dvh max-h-none w-full max-w-none bg-black/90 text-white backdrop:bg-transparent open:flex touch-pinch-zoom items-center justify-center p-4"
+      onCancel={onClose}
+      onClick={event => {
+        if (event.target === event.currentTarget) onClose();
+      }}
+      onKeyDown={event => {
+        if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+          event.preventDefault();
+          move(event.key === "ArrowRight" ? 1 : -1);
+        }
+      }}
+      onTouchStart={event => {
+        const touch = event.touches[0];
+        start.current = event.touches.length === 1 ? { x: touch.clientX, y: touch.clientY } : null;
+      }}
+      onTouchCancel={() => { start.current = null; }}
+      onTouchEnd={event => {
+        if (!start.current) return;
+        const touch = event.changedTouches[0];
+        const dx = touch.clientX - start.current.x;
+        const dy = touch.clientY - start.current.y;
+        start.current = null;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) && (window.visualViewport?.scale ?? 1) <= 1) {
+          move(dx < 0 ? 1 : -1);
+        }
+      }}
+    >
+      <button type="button" onClick={onClose} aria-label="Close"
+        className="absolute top-4 right-4 rounded-md bg-black/60 p-3 hover:bg-black/80">
+        <CloseIcon />
+      </button>
+      <img {...group.photos[index]} className="max-h-full max-w-full object-contain" />
+      {count > 1 && (
+        <div className="absolute bottom-4 flex items-center gap-2 rounded-full bg-black/70 px-1 text-sm">
+          <button type="button" aria-label="Previous photo" className="size-11 text-xl" onClick={() => move(-1)}>←</button>
+          <span aria-live="polite" className="tabular-nums">{index + 1} / {count}</span>
+          <button type="button" aria-label="Next photo" className="size-11 text-xl" onClick={() => move(1)}>→</button>
+        </div>
+      )}
+    </dialog>
+  );
+};
+
 const BlogImage = ({
   src,
   alt,
@@ -165,7 +231,18 @@ const BlogImage = ({
   postSlug,
   ...props
 }: ImgHTMLAttributes<HTMLImageElement> & { title?: string; postSlug?: string }) => {
-  const [isOpen, setIsOpen] = useState(false);
+  const thumbnail = useRef<HTMLImageElement>(null);
+  const [group, setGroup] = useState<PhotoGroup | null>(null);
+  const openViewer = () => {
+    const image = thumbnail.current;
+    if (!image) return;
+    const row = image.closest(".blog-photo-row");
+    const images = row ? Array.from(row.querySelectorAll<HTMLImageElement>(".blog-photo > img")) : [image];
+    setGroup({
+      photos: images.map(({ src, alt }) => ({ src, alt })),
+      index: images.indexOf(image),
+    });
+  };
   const resolved = src ? resolveBlogImageSrc(src, postSlug) : undefined;
   const alignLeft = /\s*\|\s*align=left\s*$/.test(title ?? "");
   const imageTitle = alignLeft ? title?.replace(/\s*\|\s*align=left\s*$/, "") : title;
@@ -181,15 +258,16 @@ const BlogImage = ({
       <img
         {...props}
         src={resolved}
+        ref={thumbnail}
         alt={alt ?? ""}
         className="block h-auto w-full cursor-zoom-in rounded-lg border border-gray-200"
         loading="lazy"
         decoding="async"
-        onClick={() => setIsOpen(true)}
+        onClick={openViewer}
       />
       <button
         type="button"
-        onClick={() => setIsOpen(true)}
+        onClick={openViewer}
         aria-label="View fullscreen"
         className="absolute top-2 right-2 rounded-md bg-black/60 p-1.5 text-white opacity-80 transition-opacity hover:bg-black/80 hover:opacity-100"
       >
@@ -210,37 +288,7 @@ const BlogImage = ({
   return (
     <>
       {content}
-      {isOpen ? (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center overflow-auto bg-black/90 p-4"
-          role="dialog"
-          aria-modal="true"
-          tabIndex={-1}
-          ref={(node) => node?.focus()}
-          onClick={() => setIsOpen(false)}
-          onKeyDown={(event) => {
-            if (event.key === "Escape") setIsOpen(false);
-          }}
-        >
-          <button
-            type="button"
-            onClick={(event) => {
-              event.stopPropagation();
-              setIsOpen(false);
-            }}
-            aria-label="Close"
-            className="absolute top-4 right-4 rounded-md bg-white/10 p-2 text-white transition-colors hover:bg-white/20"
-          >
-            <CloseIcon />
-          </button>
-          <img
-            src={resolved}
-            alt={alt ?? ""}
-            className="max-h-full max-w-full cursor-zoom-out object-contain"
-            onClick={(event) => event.stopPropagation()}
-          />
-        </div>
-      ) : null}
+      {group && <PhotoViewer group={group} onClose={() => setGroup(null)} />}
     </>
   );
 };
