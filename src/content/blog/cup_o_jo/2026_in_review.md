@@ -27,11 +27,11 @@ Most of my time with EWB was online, so it was also special to finally see a con
 
 ### July 6-11: International Conference on Machine Learning, Seoul 🇰🇷
 
-Attending ICML was not initially on my 2026 bucket list! But was a very welcome plot twist. Sven and I had been working on copy-on-write within trail for ~6 months or so, but didn’t plan to turn it into a research project until early 2026. Around that time, I happened to see workshop postings for ICML workshops, and decided to try publishing it as our first piece of trail-led research.
+Attending ICML was not initially on my 2026 bucket list! But was a very welcome plot twist. Sven and I had been working on copy-on-write within trail for ~6 months or so, but didn’t plan to turn it into a research project until early 2026. Around that time, I happened to see workshop postings for ICML, and decided to try publishing it as our first piece of trail-led research.
 
 This project taught me a ton – about conceiving and carrying out a research project (shifting my mindset from ‘developer’ to ‘researcher’), academic writing, and learning to trust my instincts and research judgement. I was sort of my own supervisor. I had co-written one paper previously, and learned a lot about the publishing process from that experience, but leading a project was new and I think helped me grow substantially. I loved the whole process – from coming up with an idea, thinking about how to test it and analyze the results, the subtlety in articulating what our experiment actually showed, to finally sharing it with other researchers at the conference.
 
-Not to be dramatic, but the event itself changed a lot for me (!) As someone who is currently a software engineer, I thought I might feel like an outsider at an academic conference, but it wasn’t that way at all. Instead, it was that feeling of relief when you find a group of people that make you so excited and inspired, after having worked independently for some time. I’d known since graduating that I still very much enjoyed research, but being there reaffirmed just how much.
+As someone who is currently a software engineer, I thought I might feel like an outsider at an academic conference, but it wasn’t that way at all. Instead, it was that feeling of relief when you find a group of people that make you so excited and inspired, after having worked independently for some time. I’d known since graduating that I still very much enjoyed research, but being there reaffirmed just how much.
 
 I got to know people in academia who were interested in similar topics as me, had a really lovely reuniting with my former thesis supervisor, and even got to know some other research-oriented engineers (the selfie below was just after a lovely convo with two of them :). It’s like I was exploding with things that, before this event, had only floated around in my head, and now I finally got to share my excitement with other people. Overall, I was so so grateful to trail for having given me this opportunity.
 
@@ -39,13 +39,13 @@ I got to know people in academia who were interested in similar topics as me, ha
 
 ### October 28-30: Mozilla Festival, Barcelona 🇪🇸
 
-This was so cool. I think very highly of Mozilla as an organization – I like their mission promoting open-source tools, and find it cool how their events always have some mix of developers, policy-oriented people, and artists. The people there seem so genuinely passionate and driven, and excited to learn from one another. The atmosphere reminds me somewhat of EWB, but a bit more tech-flavoured.
+This was so cool. I think very highly of Mozilla as an organization – I like their mission promoting open-source tools, and find it cool how their events always have some mix of developers, policy-oriented people, and artists. The people there seem so genuinely passionate and driven, and excited to learn from one another. The atmosphere reminds me somewhat of EWB, just a bit more tech-flavoured.
 
 Sooo then having the chance to speak on a panel at the event was awesome. The panel was about operationalizing AI governance. I spoke mostly about my work at trail – and how hard it can be to build governance systems that keep up with AI adoption. In the end, the conversation veered towards the ethics of using AI systems in AI governance. This is, of course, a bit of a controversial topic – but it was cool to hear everyones’ takes and chip in my own. The audience had good questions too, and the room was completely full. Despite my usual pre-public speaking nerviness, I ended up enjoying it a lot!
 
-As an added bonus, two of the other panelists were UofT alumni (one was even an EngSci alumnus). It’s always funny to meet EngScis in the wild. I think that particularly, having spent so much time living abroad, I’ve grown used to people not being too familiar with my university program or city – so when I meet someone who shared that experience, there’s automatically a sense of comfort and familiarity (and of course, mutual respect for having completed it) – I’ll even notice small traits in myself come out that were dormant since my time in the program. I feel like when you spend so much time in a new culture and somewhat unfamiliar environment, this bit of relief / comfort is especially memorable and was a really nice treat.
-
 ![Festival group in the Supercomputing center](9.webp) ![Mozilla Festival stage](10.webp) ![Panelists together](11.webp) ![Audience at the panel](12.webp) ![Speaking on the panel](13.webp)
+
+As an added bonus, two of the other panelists were UofT alumni (one was even an EngSci alumnus). It’s always funny to meet EngScis in the wild. Having spent so much time living abroad, I’ve grown used to people not being familiar with my university program or city – so when I meet someone who shared that experience, there’s automatically some comfort and familiarity (and of course, mutual respect for having completed it). I feel like after so much time in a new culture and somewhat unfamiliar environment, this bit of relief / comfort is especially memorable and was so nice.
 
 ### September - December: Final ReDI Semester, Munich 🇩🇪
 
@@ -69,17 +69,17 @@ When my good friend and top-tier travel buddy, Thérèse, suggested we try a hik
 
 This was a women’s trip, so in addition to being only girls, we got to meet many inspiring Amazigh women. Our tour was led by Chaimae, who was so smart and talented and wise, and honestly wound up feeling more like a big sister than a tour guide by the end of the trip (thats us in the picture below 👭!). We started in Marrakech and visited four villages (Bou Tharar → Agouti → Rbat Village → Issoumar → back to Bou Tharar), hiking between each. Chaimae introduced us to her friends at each stop, and taught us about their traditions, food, dances, and so much more. I firmly believe that she helped us see much more of the beauty in the country, as compared to if we had gone on our own, and I felt so welcomed and inspired by everyone we visited.
 
-The highlight of the trip for me was meeting this little goat who we called Lenny while visiting a family of nomads on our hike between Agouti and Rbat Village. He was so teeny, and he came over to us for petting even though it took his shaky little legs so long to walk the ~50m over to our spot, it was really so sweet. He is still my home screen on my phone 🖤
+![Lunch under a woven canopy](26.webp) ![Mountain view through an arch](28.webp) ![Hanging lanterns](29.webp) ![Jo Chaimae](30.webp) ![Decorated archway](31.webp) ![Green mountain valley](27.webp) 
+
+The highlight of the trip for me was meeting this little goat who we called Lenny while visiting a family of nomads on our hike between Agouti and Rbat Village. He was so teeny, and he came over to us for petting even though it took his shaky little legs so long to walk the ~50m over to our spot, it was really so sweet :) He is still my home screen on my phone 🖤
+
+![Dog on the rocky trail](23.webp) ![Sitting with a dog](24.webp) ![Dog looking over the valley](25.webp) 
 
 Hiking trips always give lots of time to ponder, and this one was no different. It came at a time when I had a lot on my mind, so this was very welcomed, and I just remember feeling very happy and grateful by the end of the trip. On the whole, it was a once-in-a-lifetime experience and one of the most beautiful things I’ve done!
 
-Just after the trip, I made a video of the experience:
+Just after the trip, I made this video to remember it ☀️
 
 <video title="Morocco | w=800" src="https://drive.google.com/file/d/1lPX0b9kPjJFEW93XOPiPFH2Q-4V7XAWv/view?usp=sharing"></video>
-
-And here are the photos:
-
-![Dog on the rocky trail](23.webp) ![Sitting with a dog](24.webp) ![Dog looking over the valley](25.webp) ![Lunch under a woven canopy](26.webp) ![Green mountain valley](27.webp) ![Mountain view through an arch](28.webp) ![Hanging lanterns](29.webp) ![Two friends laughing](30.webp) ![Decorated archway](31.webp)
 
 ### May 14: Via Ferrata with Markéta (Ettaler Manndl) ⛰️
 
@@ -101,7 +101,7 @@ I think it’s crazy that I can just take a train to Austria for the day to run 
 
 In 2026, Nick once again took the coveted most-binjo-items-co-completed-with-jo crown 👑. This bike day was originally supposed to take place in 2025, when one of my binjo items was to do a 150km ride. Instead, it was bumped to this year, where it went towards two of my 6x75km bike ride items.
 
-It was gorgeous and very fun, albeit mostly type 2 fun because unfortunately the bike I used didn’t fit me too well so I had horrendous back pain haha. But the positive parts included delicious snacks, lots of yapping, and a perfectly timed Weißwurst lunch in the rain! :D
+It was gorgeous and very fun, albeit mostly type 2 fun because unfortunately the bike I used didn’t fit me too well so I had horrendous back pain for much of the later kms haha. But the positive parts included delicious snacks, lots of yapping, and a perfectly timed Weißwurst lunch in the rain! :D
 
 “Fünfseenland” translates from German to five (fünf) lakes (see) region/country (land), so naturally, this route encircles five lakes nearby Munich, and we took one photo per lake (see below 😎).
 
@@ -115,7 +115,7 @@ The Zugspitze is the highest mountain in Germany, and its not uncommon for peopl
 
 I re-routed twice at the start because of unexpected trail closures (I had one backup route, but not two haha) so I was admittedly lost for a little bit – but then thankfully, ran into two guys who were also headed to the top and even more lost than I 😄 Between the three of us, we managed to find a new route and spent much of that day hiking up as a trio. The hike itself was beautiful – it starts in a gorge and mostly follows the river. I think the first day was around ~22kms in total, including the detours, and I spent the night at a hütte.
 
-This was my first time in a hütte and holy moly they are so nice! They’re much more elaborate than the word ‘hütte’ had me believe – basically its a nice house, with rooms that have bunk beds and blankets where you can sleep (pictured). The food was delicious, and it was so homey eating in the dining room all together and getting to know the other guests. As I said, I went ‘alone’ but really spent most of the trip amongst other people, and it was so so fun. The morning view from the hütte (also pictured) was breathtaking and I can’t imagine anything nicer to wake up to. I think I left at around ~7am the next day for the second leg.
+This was my first time in a hütte and woah they are so nice! They’re much more elaborate than the word ‘hütte’ had me believe – basically its a nice house, with rooms that have bunk beds and blankets where you can sleep (pictured). The food was delicious, and it was so homey eating in the dining room all together and getting to know the other guests. As I said, I went ‘alone’ but really spent most of the trip amongst other people, and it was so so fun. The morning view from the hütte (also pictured) was breathtaking and I can’t imagine anything nicer to wake up to. I think I left at around ~7am the next day for the second leg.
 
 ![Bunk in the mountain hut](45.webp) ![Alpine valley](46.webp) ![Sun behind the ridge](47.webp)
 
@@ -149,7 +149,7 @@ Another highlight of my visit to Toronto was reuniting with an old EWB friend wh
 
 ## Travelling
 
-This post is getting rather long so I will keep these segments short and sweet, only listing out my favourite parts of each :) I got to travel a ton this year
+This post is getting rather long so I will keep these segments short and sweet, only listing out the highlights of each :) 
 
 ### January 18, May 17, and December 18: Salzburg
 
@@ -193,7 +193,7 @@ This post is getting rather long so I will keep these segments short and sweet, 
 - Did a nice bike ride of the city, ending at a beach
 - I remember it being very very very hot, with very little air conditioning, so we took it pretty easy ☀️😅
 
-![Vienna gardens](88.webp) ![Palace courtyard](89.webp) ![Sculpted fountain](90.webp) ![The Last Supper beneath tall church windows](vienna-01.webp) ![Waterfront seating under red parasols](vienna-02.webp) ![Ornate dome with a ring of sunlit windows](vienna-03.webp)
+![Vienna gardens](88.webp) ![Palace courtyard](89.webp) ![Sculpted fountain](90.webp) ![The Last Supper beneath tall church windows](vienna-01.webp) ![Ornate dome with a ring of sunlit windows](vienna-03.webp) ![Waterfront seating under red parasols](vienna-02.webp) 
 
 ### July 6-11: Seoul 🇰🇷
 
