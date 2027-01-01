@@ -226,67 +226,67 @@ This post is getting rather long so I will keep these segments short and sweet, 
 
 ![Paris street at dusk](106.webp) ![Columned façade](107.webp) ![Three works at the Musée d’Orsay](108.webp) ![Paris square](109.webp) ![Red storefront](110.webp) ![Painting of pink houses and a bright orange hillside](paris-01.webp) ![Bookshelves beside a curtained window](paris-02.webp) ![Visitors beneath the glass roof of the Musée d’Orsay](paris-03.webp) ![Sculpted bust draped in golden stone](paris-04.webp) ![Visitors silhouetted against the Musée d’Orsay clock](paris-05.webp) ![Illustrated postcards at a sidewalk café](paris-06.webp) ![Shakespeare and Company bookshop](paris-07.webp) ![Fountain at sunset](paris-08.webp) ![Gilded statues silhouetted at dusk](paris-09.webp) ![Painting of a riverside road lined with bare trees](paris-10.webp) ![White polar bear sculpture at the Musée d’Orsay](paris-11.webp) ![View over the Musée d’Orsay sculpture hall](paris-12.webp)
 
-## Having fun closer to home
+## Last but not least...
 
-### New Year’s Party:
+a rapid-fire of some of my favourite miscellaneous memories from this year :D
 
-![New Year’s fireworks](111.webp "|row|align=left") ![Midnight celebrations](112.webp)
+<div data-album="photos">
 
-### Sledging! in Schliersee (x2)
+- ### 2026 New Year’s party
 
-In February:
+  ![New Year’s fireworks](111.webp) ![Midnight celebrations](112.webp)
 
-![Snowy sledging trail](113.webp "|row|align=left") ![Mountains at dusk](114.webp)
+- ### Sledging in Schliersee, February & December
 
-And in December:
+  ![Snowy sledging trail](113.webp) ![Mountains at dusk](114.webp) ![Meal after sledging](115.webp) ![Walking through the snow](116.webp)
 
-![Meal after sledging](115.webp "|row|align=left") ![Walking through the snow](116.webp)
+- ### Summer dinners on the balcony
 
-### Summer dinners on the balcony:
+  ![Balcony dinner](117.webp)
 
-![Balcony dinner](117.webp "|row|align=left")
+- ### And the sunsets that followed …
 
-### And the spectacular sunsets that followed …
+  ![Sunset over the rooftops](118.webp)
 
-![Sunset over the rooftops](118.webp "|row|align=left")
+- ### Pottery decorating with trail
 
-### Pottery decorating with trail:
+  ![Pottery painting with colleagues](119.webp)
 
-![Pottery painting with colleagues](119.webp "|row|align=left")
+- ### Sven’s rubber duck birthday cake
 
-### Baking Sven’s iconic rubber duck birthday cake:
+  ![Rubber duck birthday cake](120.webp)
 
-![Rubber duck birthday cake](120.webp "|row|align=left")
+- ### My first year gardening!
 
-### My first year doing a garden!
+  ![Balcony plants](121.webp) ![Seedlings in pots](122.webp) ![Homegrown cucumber](123.webp) ![Tomatoes and cucumbers](124.webp)
 
-![Balcony plants](121.webp "|row|align=left") ![Seedlings in pots](122.webp) ![Homegrown cucumber](123.webp) ![Tomatoes and cucumbers](124.webp)
+- ### Sooooo much hiking and trail running
 
-### Sooooo much hiking and trail running:
+  ![Sun over snowy peaks](125.webp) ![Running through trees](126.webp) ![Rocky mountain trail](127.webp)
 
-![Sun over snowy peaks](125.webp "|row|align=left") ![Running through trees](126.webp) ![Rocky mountain trail](127.webp)
+- ### trail getting acquired
 
-### trail getting acquired:
+  ![The trail team](128.webp)
 
-![The trail team](128.webp "|row|align=left")
+- ### Bleachers in Munich
 
-### Bleachers concert in Munich:
+  ![Blue concert lights](129.webp) ![Bleachers on stage](130.webp) ![Crowd at the concert](131.webp)
 
-I was spoiled with good concerts in 2026
+  I was spoiled with good concerts in 2026
 
-![Blue concert lights](129.webp "|row|align=left") ![Bleachers on stage](130.webp) ![Crowd at the concert](131.webp)
+- ### My first Bayern Munich game
 
-### My first Bayern Munich game:
+  ![Stadium entrance](133.webp) ![Bayern Munich pitch](132.webp) 
 
-![Bayern Munich pitch](132.webp "|row|align=left") ![Stadium entrance](133.webp)
+- ### Birthday dinners for friends :)
 
-### Birthday dinners for friends :)
+  ![Birthday dinner with friends](134.webp) ![Friends around the table](135.webp)
 
-![Birthday dinner with friends](134.webp "|row|align=left") ![Friends around the table](135.webp)
+- ### And of course, the Christmas markets
 
-### And of course, the christmas markets:
+  ![Christmas tree at night](136.webp) ![Christmas market at dusk](137.webp) ![Tree in the town square](138.webp) ![Decorated market stall](139.webp) ![Santa decorations](140.webp) ![Illuminated town hall](141.webp) ![Warm drink at the market](142.webp)
 
-![Christmas tree at night](136.webp "|row|align=left") ![Christmas market at dusk](137.webp) ![Tree in the town square](138.webp) ![Decorated market stall](139.webp) ![Santa decorations](140.webp) ![Illuminated town hall](141.webp) ![Warm drink at the market](142.webp)
+</div>
 
 ## Favourite Books of the Year
 
@@ -298,4 +298,4 @@ I was spoiled with good concerts in 2026
 
 ## The End!
 
-All in all, 2026 was a pretty amazing year. It certainly came with many ups and downs. I find its easy to get caught up in the harder parts, especially just after a busy stretch. But looking back on it all with a birds-eye-view, I feel so insanely lucky to have had all of these experiences and I don't take it for granted in the least. On to 2027 😎
+All in all, 2026 was a pretty amazing year. It certainly came with many ups and downs -- and its easy to get caught up in the harder parts, especially just after a busy stretch. But looking back on it all with a birds-eye-view, I feel so insanely lucky to have had all of these experiences and I don't take it for granted in the least. On to 2027 😎

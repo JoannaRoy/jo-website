@@ -24,6 +24,7 @@ const blogSanitizeSchema = {
   tagNames: [...(defaultSchema?.tagNames ?? []), "video"],
   attributes: {
     ...defaultSchema.attributes,
+    div: [...(defaultSchema.attributes?.div ?? []), "dataAlbum"],
     img: [...(defaultSchema?.attributes?.img ?? []), "title", "loading", "decoding"],
     video: ["src", "title", "controls", "loop", "muted", "playsinline", "preload", "poster"],
     source: [...(defaultSchema?.attributes?.source ?? []), "src", "type"],
