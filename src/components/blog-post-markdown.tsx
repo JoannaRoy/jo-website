@@ -96,6 +96,26 @@ const BlogVideo = ({
   // min(...) keeps the declared max-width on desktop without forcing overflow on narrow mobile screens.
   const videoStyle = maxWidthPx ? { maxWidth: `min(${maxWidthPx}px, 100%)` } : undefined;
   const videoRef = useRef<HTMLVideoElement>(null);
+  const driveId = resolved?.match(/^https:\/\/drive\.google\.com\/file\/d\/([\w-]+)\/(?:view|preview)(?:[?#].*)?$/)?.[1];
+
+  if (driveId) {
+    return (
+      <figure className="mx-auto my-4 md:my-6" style={videoStyle}>
+        <iframe
+          src={`https://drive.google.com/file/d/${driveId}/preview`}
+          title={caption || "Google Drive video"}
+          className="block aspect-video w-full rounded-lg border border-gray-200"
+          loading="lazy"
+          allowFullScreen
+        />
+        <figcaption className="mt-2 text-center text-sm">
+          <a href={resolved} target="_blank" rel="noopener noreferrer" className="text-(--link) underline">
+            Watch {caption || "video"} on Google Drive
+          </a>
+        </figcaption>
+      </figure>
+    );
+  }
 
   const handleFullscreen = () => {
     const video = videoRef.current;
@@ -154,7 +174,7 @@ const BlogImage = ({
 
   const imageButton = (
     <div
-      className={"relative block " + (alignLeft ? "mr-auto" : "mx-auto") + (caption ? "" : " my-4 md:my-6")}
+      className={"blog-photo relative block " + (alignLeft ? "mr-auto" : "mx-auto") + (caption ? "" : " my-4 md:my-6")}
       style={wrapperStyle}
     >
       <img
@@ -295,6 +315,18 @@ export const BlogPostMarkdown = ({ markdown, postSlug }: BlogPostMarkdownProps) 
               c.type === "element" && (c.tagName === "img" || c.tagName === "video"),
           );
           if (hasImage) {
+            const items = node?.children?.filter(c => c.type !== "text" || c.value.trim()) ?? [];
+            const first = items[0] ?? undefined;
+            const firstTitle = first?.type === "element" ? first.properties.title : undefined;
+            const alignLeft = firstTitle === "|row|align=left";
+            const useRow = items.length > 1 || firstTitle === "|row" || alignLeft;
+            if (useRow && items.every(c => c.type === "element" && c.tagName === "img")) {
+              return (
+                <div {...props} data-align={alignLeft ? "left" : undefined} className="blog-photo-row my-3 flex gap-2 overflow-x-auto pb-1 md:gap-3">
+                  {children}
+                </div>
+              );
+            }
             return <div className="my-3 md:my-4" {...props}>{children}</div>;
           }
           return (
@@ -359,7 +391,7 @@ export const BlogPostMarkdown = ({ markdown, postSlug }: BlogPostMarkdownProps) 
           </li>
         ),
         img: ({ src, alt, title, ...props }) => (
-          <BlogImage src={src} alt={alt} title={title} postSlug={postSlug} {...props} />
+          <BlogImage src={src} alt={alt} title={title === "|row" || title === "|row|align=left" ? undefined : title} postSlug={postSlug} {...props} />
         ),
         video: ({ src, title, children, ...props }) => (
           <BlogVideo src={src} title={title} postSlug={postSlug} {...props}>

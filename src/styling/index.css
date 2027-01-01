@@ -218,3 +218,28 @@ button, a {
 .font-body summary {
   font-family: inherit;
 }
+
+.blog-photo-row {
+  justify-content: safe center;
+}
+
+.blog-photo-row[data-align="left"] {
+  justify-content: flex-start;
+}
+
+.blog-photo-row > :is(.blog-photo, figure) {
+  flex: none;
+  margin: 0;
+}
+
+.blog-photo-row .blog-photo > img {
+  height: clamp(9rem, 12vw, 14rem);
+  width: auto;
+  max-width: none;
+}
+
+@media (width < 48rem) {
+  .blog-photo-row .blog-photo > img {
+    height: 14rem;
+  }
+}
