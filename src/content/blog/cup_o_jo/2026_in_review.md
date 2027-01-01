@@ -79,7 +79,7 @@ Long walks/hikes always give lots of time to ponder, and this trip was no differ
 
 Just after the trip, I made this video to remember it ☀️
 
-<video title="Morocco (6:37) | w=800" poster="27.webp" src="morocco.mp4"></video>
+<video title="Morocco | w=800" src="https://drive.google.com/file/d/1lPX0b9kPjJFEW93XOPiPFH2Q-4V7XAWv/view?usp=sharing"></video>
 
 ### May 14: Via Ferrata with Markéta (Ettaler Manndl) ⛰️
 
