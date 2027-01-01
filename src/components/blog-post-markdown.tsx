@@ -88,6 +88,7 @@ const CloseIcon = () => (
 
 const BlogVideo = ({
   src,
+  poster,
   title,
   children,
   postSlug,
@@ -97,6 +98,7 @@ const BlogVideo = ({
   const { caption, maxWidthPx } = parseBlogImageTitle(title);
   // min(...) keeps the declared max-width on desktop without forcing overflow on narrow mobile screens.
   const videoStyle = maxWidthPx ? { maxWidth: `min(${maxWidthPx}px, 100%)` } : undefined;
+  const posterSrc = poster ? resolveBlogImageSrc(poster, postSlug) : undefined;
   const videoRef = useRef<HTMLVideoElement>(null);
   const driveId = resolved?.match(/^https:\/\/drive\.google\.com\/file\/d\/([\w-]+)\/(?:view|preview)(?:[?#].*)?$/)?.[1];
 
@@ -139,6 +141,7 @@ const BlogVideo = ({
           {...props}
           ref={videoRef}
           src={resolved}
+          poster={posterSrc}
           controls
           playsInline
           preload="metadata"
