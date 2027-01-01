@@ -79,7 +79,7 @@ Long walks/hikes always give lots of time to ponder, and this trip was no differ
 
 Just after the trip, I made this video to remember it ☀️
 
-<video title="Morocco | w=800" src="https://drive.google.com/file/d/1lPX0b9kPjJFEW93XOPiPFH2Q-4V7XAWv/view?usp=sharing"></video>
+<video title="Morocco (6:37) | w=800" poster="27.webp" src="https://drive.google.com/file/d/1lPX0b9kPjJFEW93XOPiPFH2Q-4V7XAWv/view?usp=sharing"></video>
 
 ### May 14: Via Ferrata with Markéta (Ettaler Manndl) ⛰️
 
@@ -141,7 +141,7 @@ Below are some photos from the adventure:
 
 ![Paddling at sunset](56.webp) ![Scrambling over rocks](57.webp) ![Group on the ridge](58.webp) ![Crossing the marsh](59.webp) ![Hiking with packs](60.webp) ![Portaging gear](61.webp) ![Lake through the trees](62.webp) ![Forest campsite](63.webp) ![Canoe on the lake](64.webp)
 
-### August 24: Sailing for the first time
+### August 24: Sailing for the first time ⛵
 
 Another highlight of my visit to Toronto was reuniting with an old EWB friend who happened to have taken up sailing as a hobby since we last spoke :D He invited me to join him for a day, and taught me the basics on a loop of the Toronto islands. This was so so so fun!! I had never been sailing before, but loved being on the water and also the chance to catch up with my friend. I think I’m honestly very lucky to have such cool friends.
 
@@ -151,7 +151,7 @@ Another highlight of my visit to Toronto was reuniting with an old EWB friend wh
 
 This post is getting rather long so I will keep these segments short and sweet, only listing out the highlights of each :) 
 
-### January 18, May 17, and December 18: Salzburg
+### January 18, May 17, and December 18: Salzburg 🇦🇹
 
 - Tour of Mozart’s birthplace museum
 - Mirabelle gardens
@@ -161,7 +161,7 @@ This post is getting rather long so I will keep these segments short and sweet, 
 
 ![Mozart museum room](67.webp) ![Skating rink](68.webp) ![Garden walkway](69.webp) ![Salzburg by the river](70.webp) ![Crowds at the Christmas market at dusk](salzburg-01.webp) ![Evening lights reflected in the Salzach](salzburg-02.webp) ![Illuminated bridge and hilltop fortress at night](salzburg-03.webp) ![Painting of Salzburg in a gallery window](salzburg-04.webp) ![Schnitzel with potatoes and berry sauce](salzburg-05.webp) ![Group in traditional dress beside Salzburg Cathedral](salzburg-06.webp) ![Pastel buildings along the Salzach with mountains beyond](salzburg-07.webp)
 
-### March 12-14: Hamburg
+### March 12-14: Hamburg 🇩🇪
 
 - Arkells concert!! I got to be so close, and he did an acoustic version of my (then unreleased) now favourite song 🥺They are absolutely awesome live.
 - Touring art galleries, and the Miniatur Wunderland museum.
@@ -169,16 +169,16 @@ This post is getting rather long so I will keep these segments short and sweet, 
 
 ![Arkells in the crowd](71.webp) ![Concert lights](72.webp) ![Hamburg canal](73.webp) ![Framed painting](74.webp) ![Gallery wall](75.webp) ![Miniature railway](76.webp) ![Artwork on a white wall](77.webp) ![Colourful gallery piece](78.webp)
 
-### May 28 - June 2: London & Oxford
+### May 28 - June 2: London & Oxford 🏴󠁧󠁢󠁥󠁮󠁧󠁿
 
 - Classic Big Bus tour (of course).
-- Visiting many friends!! Three friends in London and two in Oxford. Catching up with each of them was so so nice. It was also my first time ever being in Oxford. We got to watch a mutual friend’s play, which was a nice bonus :)
+- Visiting many friends!! Three friends in London and two in Oxford. Catching up with each of them was so so nice. It was also my first time ever being in Oxford. We got to watch a friend’s play, which was a nice bonus.
 - We visited during a heat wave, so it was very very hot. I had some funny trials and tribulations on the tube.
 - Seeing War Horse. Holy moly is that ever cool!! The puppets were just as spectacular as everyone said they would be.
 
 ![London Eye](79.webp) ![Tower Bridge](80.webp) ![Friends in Oxford](81.webp) ![Radcliffe Camera](82.webp)
 
-### June 3-5: Amsterdam
+### June 3-5: Amsterdam 🇳🇱
 
 - Seeing Harry Styles live!! raaaaaa! I am an embarrassingly big fan and had never seen him live before! The show was amazing!! 🎸
 - A canal tour (so many canals!)

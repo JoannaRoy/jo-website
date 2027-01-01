@@ -88,6 +88,7 @@ const CloseIcon = () => (
 
 const BlogVideo = ({
   src,
+  poster,
   title,
   children,
   postSlug,
@@ -97,14 +98,26 @@ const BlogVideo = ({
   const { caption, maxWidthPx } = parseBlogImageTitle(title);
   // min(...) keeps the declared max-width on desktop without forcing overflow on narrow mobile screens.
   const videoStyle = maxWidthPx ? { maxWidth: `min(${maxWidthPx}px, 100%)` } : undefined;
+  const posterSrc = poster ? resolveBlogImageSrc(poster, postSlug) : undefined;
   const videoRef = useRef<HTMLVideoElement>(null);
   const driveId = resolved?.match(/^https:\/\/drive\.google\.com\/file\/d\/([\w-]+)\/(?:view|preview)(?:[?#].*)?$/)?.[1];
 
   if (driveId) {
     return (
       <figure className="mx-auto my-4 md:my-6" style={videoStyle}>
-        {/* Drive's mobile controls overflow small frames. Scale the entire player with them. */}
-        <div className="drive-player overflow-hidden rounded-lg bg-black">
+        <a
+          href={resolved}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`Open ${caption || "video"} in Google Drive (new tab)`}
+          className="drive-video-preview group relative aspect-video w-full items-center justify-center overflow-hidden rounded-lg bg-slate-800 p-3 focus-visible:outline-2 focus-visible:outline-offset-2"
+        >
+          {posterSrc && <img src={posterSrc} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />}
+          <span className="relative inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-black/80 px-4 py-2 text-center text-sm font-semibold text-white group-hover:bg-black">
+            <span aria-hidden="true">▶</span> Open in Google Drive
+          </span>
+        </a>
+        <div className="drive-player aspect-video w-full overflow-hidden rounded-lg bg-black">
           <iframe
             src={`https://drive.google.com/file/d/${driveId}/preview`}
             title={caption || "Google Drive video"}
@@ -113,7 +126,7 @@ const BlogVideo = ({
             allowFullScreen
           />
         </div>
-        <figcaption className="mt-2 text-center text-sm">
+        <figcaption className="drive-player-caption mt-2 text-center text-sm">
           <a href={resolved} target="_blank" rel="noopener noreferrer" className="text-(--link) underline">
             Watch {caption || "video"} on Google Drive
           </a>
@@ -139,6 +152,7 @@ const BlogVideo = ({
           {...props}
           ref={videoRef}
           src={resolved}
+          poster={posterSrc}
           controls
           playsInline
           preload="metadata"
